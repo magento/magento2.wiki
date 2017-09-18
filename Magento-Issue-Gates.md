@@ -2,7 +2,7 @@ Magento issues that are reported on the public [GitHub](https://github.com/magen
 The purpose of these gates is to identify core technical issues common to all reported tickets, and to show the progress on each individual reported issue. 
 
 ### Gate 1 - Automatic Verification	
-**Goal**: Automatically verify that reported issue follows Issue Reporting Guidelines. The reported issue must contain **all** the following keywords in the description section:
+**Goal**: Automatically verify that reported issue follows [Issue Reporting Guidelines](https://github.com/magento/magento2/wiki/Issue-reporting-guidelines). The reported issue must contain **all** the following keywords in the description section:
 * _Preconditions_
 * _Steps to Reproduce_
 * _Actual Result_

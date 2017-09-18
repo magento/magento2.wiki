@@ -57,4 +57,4 @@ If the issue was reproduced on `Gate 3`, we’ll create an internal `MAGETWO`�
 
 Project columns will reflect the internal ticket status on the public GitHub.
 
-Once an issue has been added to a project(s), either Magento Core Developers or Magento Community Developers can fix it. We encourage everyone to join the Magento Community Contribution Team and submit Pull Request with the bug fix to the [magento/magento2](https://github.com/magento/magento2/pulls) repository. 
+Once an issue has been added to a project(s), either Magento Core Developers or Magento Community Developers can fix it. We encourage everyone to join the Magento Community Contribution Team and submit Pull Request with the bug fix to [magento/magento2](https://github.com/magento/magento2/pulls) repository. 

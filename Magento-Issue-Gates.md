@@ -49,7 +49,7 @@ We can add the following labels:
 * `Can not Reproduce` - the issue is not reproducible on reported version
 
 ### Bug Fix
-If the issue was reproduced on `Gate 3`, we’ll create an internal `MAGETWO` ticket to track the progress of the issue. We’ll then add this issue to the corresponding project(s):(s): 
+If the issue was reproduced on `Gate 3`, we’ll create an internal `MAGETWO` ticket to track the progress of the issue. We’ll then add this issue to the corresponding project(s): 
 * [Issues in 2.0](https://github.com/magento/magento2/projects/16)
 * [Issues in 2.1](https://github.com/magento/magento2/projects/15)
 * [Issues in 2.2](https://github.com/magento/magento2/projects/17)

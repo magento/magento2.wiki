@@ -29,4 +29,3 @@ We welcome your contributions and your feedback to this project is very valuable
 * [Magento 2 Technical Guidelines](http://devdocs.magento.com/guides/v2.1/coding-standards/technical-guidelines/technical-guidelines.html)
 * [Backward Compatibility Development Guide](http://devdocs.magento.com/guides/v2.1/ext-best-practices/extension-coding/backwards-compatible-development/index.html)
  
-> Disclaimer: Magento 2 is currently at development stage. The information contained herein is subject to change without notice and is not warranted to be error-free. The software and documentation is provided WITHOUT ANY WARRANTY and it is NOT intended for commercial applications and may be used at your own risk. 

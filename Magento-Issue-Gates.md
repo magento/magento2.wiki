@@ -29,12 +29,7 @@ The purpose of these gates is to identify core technical issues common to all re
 ### Gate 3 - Reproducing the Issue
 **Goal**: Reproduce the issue following `Steps to Reproduce` from the issue description.
 
-What do we test? We test each issue against:
-* `reported version` to make sure the issue exists
-* latest version from the same release line
-* latest version from the next release line
-* latest version of the latest release line
-* latest commit from `develop` branch
+What do we test? We test each issue against latest versions from the last two minor releases (for example latest `2.1.x` release and latest `2.2.x` release) and on latest commit from `develop` branch
 
 **Results**:
 We can add the following labels:

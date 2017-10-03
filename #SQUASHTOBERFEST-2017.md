@@ -1,4 +1,4 @@
-With the recent release of Magento Commerce 2.2, we have prioritized a list of GitHub issues we'd like to see fixed. Contributors who have **two pull requests submitted and merged** as part of this program will receive limited edition t-shirts. We will also be awarding the top three contributors with special prizes.
+With the release of Magento Commerce 2.2 and Magento Open Source 2.2, we have prioritized a list of GitHub issues we'd like to see fixed. Contributors who have **two pull requests submitted and merged** as part of this program will receive limited edition t-shirts. We will also be awarding the top three contributors with special prizes.
 
 # How to join?
 1. Open [#SQUASHTOBERFEST 2017](https://github.com/magento/magento2/projects/18) dashboard and take an issue from `TODO ` or find an issue labeled [SQUASHTOBERFEST](https://github.com/magento/magento2/issues?q=is%3Aopen+is%3Aissue+label%3ASQUASHTOBERFEST+no%3Aassignee).

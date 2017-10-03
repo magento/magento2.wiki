@@ -3,11 +3,21 @@ To maintain an effective bugfix workflow and make sure issues will be solved in 
 
 Before creating an issue, please do the following:
 
-* Check the [documentation](http://devdocs.magento.com/) to make sure the behavior you are reporting is really a bug, not a feature.
+* Check the [Developer Documentation](http://devdocs.magento.com/) and [User Guide](http://docs.magento.com/m2/ce/user_guide/getting-started.html) to make sure the behavior you are reporting is really a bug, not a feature.
 * Check the [existing issues](https://github.com/magento/magento2/issues) to make sure you are not duplicating somebody’s work.
-* Make sure, that information you are about to report is a technical issue, please refer to the [Community Forums](https://community.magento.com/) or [Magento Stack Exchange](http://magento.stackexchange.com/) for technical questions.
+* Make sure, that information you are about to report is a technical issue, please refer to the [Community Forums](https://community.magento.com/) or [Magento Stack Exchange](http://magento.stackexchange.com/) for technical questions, feature requests, etc. These reports are not guaranteed to be processed within GitHub issue tracker.
+* Verify, that the issue you are about to report does not relate to the Magento Commerce. GitHub is intended for Magento Open Source users to report on issues related to Open Source only. There are no account management services associated with GitHub. You can report Commerce-related issues in one of two ways:
+    * You can use the Support portal associated with your account
+    * If you are a Partner reporting on behalf of a merchant, use the Partner portal.
+
 
 If you are sure that the problem you are experiencing is caused by a bug, file a new issue in a Github issue tracker following the recommendations below.
+
+## Issue Template
+[Issue Reporting Template](https://github.com/magento/magento2/blob/2.2-develop/ISSUE_TEMPLATE.md) is a default placeholder for every new issue. We request you to follow its sections carefully, as it ensures passing of the `Gate 1` quickly (More information is available here: [Magento Issue Gates](https://github.com/magento/magento2/wiki/Magento-Issue-Gates)).
+
+Please note, that higher level of detail in the report increases chance that someone will be able to reproduce the issue. It is hard to advice on any problems which can not be replicated.
+  
 
 ## Title
 Title is a vital part of bug report for developer and triager to quickly identify a unique issue. A well written title should contain a clear, brief explanation of the issue, making emphasis on the most important points.

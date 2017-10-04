@@ -14,7 +14,7 @@ Focusing on Magento Commerce 2.2 and Magento Open Source 2.2, we have prioritize
 If the issue is already fixed in `2.2-develop`, try to reproduce the issue on the `2.3-develop` branch. If the issue is reproducible, submit a pull request to `2.3-develop`. All submissions to the `2.3-develop` branch will be counted as well.
 
 ### 2. Will you count my pull request if I submitted it in October 2017 but it was merged in November 2017?
-All pull requests submitted on October 2017 will be counted properly in the SQUASHTOBERFEST program. We are trying to complete processing of all pull requests that were submitted in October as quickly as possible, but the review and acceptance process may require addition time to ensure the highest quality fixes.
+All pull requests submitted on October 2017 will be counted properly in the [SQUASHTOBERFEST program](https://magento.com/blog/technical/are-you-ready-magento-squashtoberfest). We are trying to complete processing of all pull requests that were submitted in October as quickly as possible, but the review and acceptance process may require addition time to ensure the highest quality fixes.
 
 ### 3. In which Magento release will all fixes be available?
 All fixes submitted to the `2.2-develop` branch in October will be available in these upcoming patch releases: Magento 2.2.2 and Magento 2.2.3.

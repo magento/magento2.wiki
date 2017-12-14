@@ -24,8 +24,8 @@ We welcome your contributions and your feedback to this project is very valuable
  
 ### USEFUL LINKS
 
-* [Contributor's Guide](http://devdocs.magento.com/guides/v2.0/contributor-guide/contributing.html)
+* [Contributor's Guide](http://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html)
 * [Magento 2 Product Documentation](http://devdocs.magento.com/)
-* [Magento 2 Technical Guidelines](http://devdocs.magento.com/guides/v2.1/coding-standards/technical-guidelines/technical-guidelines.html)
-* [Backward Compatibility Development Guide](http://devdocs.magento.com/guides/v2.1/ext-best-practices/extension-coding/backwards-compatible-development/index.html)
+* [Magento 2 Technical Guidelines](http://devdocs.magento.com/guides/v2.2/coding-standards/technical-guidelines/technical-guidelines.html)
+* [Backward Compatibility Development Guide](http://devdocs.magento.com/guides/v2.2/contributor-guide/backward-compatible-development/index.html)
  

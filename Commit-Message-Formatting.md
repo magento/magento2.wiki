@@ -9,7 +9,7 @@ We recommend including the github issue number and title, as well as some additi
 ### Commit message format
 
 ```
-magento/magenot2#<issue-number>: <issue-title>
+magento/magento2#<issue-number>: <issue-title>
  - <additional comment>
 ```
 
@@ -24,5 +24,5 @@ magento/magento2:8618: Apply coupon code button issue on checkout
 ### Tips
 
 * If it feels hard to summarize what your commit is, then try splitting it into multiple commits,
-* If there is no github issue please feel free to miss out the `magento/magenot2#<issue-number>:` section and just add a meaningful title,
+* If there is no github issue please feel free to miss out the `magento/magento2#<issue-number>:` section and just add a meaningful title,
 * If you are working on a community project please update the issue part as appropriate, for example, import export should be `magento-engcom/import-export-improvements#<issue-number>:`

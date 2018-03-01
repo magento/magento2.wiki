@@ -16,7 +16,7 @@ magento/magento2#<issue-number>: <issue-title>
 ### Commit message example
 
 ```
-magento/magento2:8618: Apply coupon code button issue on checkout
+magento/magento2#8618: Apply coupon code button issue on checkout
 
 - fixed issue with assigning coupon_code value from totals
 ```

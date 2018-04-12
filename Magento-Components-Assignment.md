@@ -65,7 +65,7 @@ Catalog | Module/AdvancedCatalog | [Kaplya, Anton](https://github.com/akaplya) (
 &nbsp; | Module/GroupedSharedCatalog | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
 &nbsp; | Module/LayeredNavigation | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
 &nbsp; | Module/LayeredNavigationStaging | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
-&nbsp; | Module/MultipleLocationInventory (WIP) | [Miniailo, Igor](https://github.com/maghamed) (@Igor Miniailo)
+&nbsp; | Module/Inventory* (WIP) | [Miniailo, Igor](https://github.com/maghamed) (@Igor Miniailo)
 &nbsp; | Module/ProductVideo | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
 &nbsp; | Module/ProductVideoStaging | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
 &nbsp; | Module/Review | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)

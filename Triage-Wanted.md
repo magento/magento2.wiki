@@ -1,0 +1,5 @@
+To improve backlog health, we are launching a new initiative &laquo;Triage Wanted&raquo;. This initiative focuses on archiving outdated or stale issues. The aim is to create a quality, community-driven backlog which will allow us to allocate the required attention more easily.
+
+Issues will be analyzed and ranked based on user involvement over time, including factors such as discussion, reactions, and attempts to fix by submitting a pull request. Based on these factors we have marked 50 issues with the label &laquo;triage wanted&raquo;. We encourage the community to take a look at these issues and provide feedback, if you have any, over the next two weeks. Items that did not get enough reaction after this two-week period will be considered inactive and archived in a separate project. We will then repeat the process every two weeks.
+
+A list of the issues currently under triage is available at the [Github project board](https://github.com/orgs/magento/projects/2) or by filtering &laquo;issues&raquo; section with the [&laquo;triage wanted&raquo;](https://github.com/magento/magento2/issues?q=is%3Aopen+is%3Aissue+label%3A%22triage+wanted%22) label.

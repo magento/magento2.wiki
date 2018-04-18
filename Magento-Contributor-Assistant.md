@@ -6,7 +6,7 @@ Currently, Magento Contributor Assistant is used to automatically deploy test in
 
 Currently, Magento Contributor Assistant supports the following commands via **comments**:
 
-# Get test instance
+# Get Test Instance
 
 ### Command
 Comment from [Community Maintainers](https://github.com/orgs/magento/teams/open-source-maintainers/members)
@@ -23,7 +23,7 @@ Admin access: http://pr-xxx.engcom.dev.magento.com/admin admin:123123q
 * [EngCom Team](https://github.com/orgs/magento/teams/core-maintainers/members)
 * Contributor
 
-# Deploy new test instance
+# Deploy New Test Instance
 
 ### Command
 Comment from [Community Maintainers](https://github.com/orgs/magento/teams/open-source-maintainers/members)

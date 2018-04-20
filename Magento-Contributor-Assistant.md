@@ -45,7 +45,7 @@ Issue verification instance is a clean Magento installation of specified version
 ### Command
 Comment from [Community Maintainers](https://github.com/orgs/magento/teams/open-source-maintainers/members)
 or [EngCom Team](https://github.com/orgs/magento/teams/core-maintaine):<br/> 
-`@magento-engcom-team give me {$VERSION} verification instance`
+`@magento-engcom-team give me {$VERSION} instance`
 Currently supported values for version are [version tags](https://github.com/magento/magento2/tags) and develop branches starting with `2.2.0` and `2.2-develop`. 
 
 ### Action

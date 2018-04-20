@@ -39,7 +39,7 @@ Admin access: http://pr-xxx.engcom.dev.magento.com/admin admin:123123q
 * [EngCom Team](https://github.com/orgs/magento/teams/core-maintainers/members)
 * Contributor
 
-# Get Issue Verification Instance
+# Get Vanilla Magento Instance
 Issue verification instance is a clean Magento installation of specified version tag or develop branch of specified release line.
 
 ### Command

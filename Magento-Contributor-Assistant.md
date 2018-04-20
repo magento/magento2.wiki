@@ -49,7 +49,9 @@ or [EngCom Team](https://github.com/orgs/magento/teams/core-maintaine):<br/>
 Currently supported values for version are [version tags](https://github.com/magento/magento2/tags) and develop branches starting with `2.2.0` and `2.2-develop`. 
 
 ### Action
-If the instance does not exist – it will be deployed. Usually, it takes ~2 minutes to deploy the instance.
+* If the instance does not exist – it will be deployed. Usually, it takes ~2 minutes to deploy the instance.
+* If instance exists it will be redeployed from scratch. 
+* By default instances have lifetime of 3 hours. All deployments are terminated after that.
 
 Admin access: http://i-xxx.engcom.dev.magento.com/admin admin:123123q
 

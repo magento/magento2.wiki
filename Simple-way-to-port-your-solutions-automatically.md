@@ -2,7 +2,7 @@
 Every Magento Contributor, who wants to deliver their solution across all Magento versions, faces the same problem. How do you port fixes easily? Currently every port requires many manual actions and takes time. To solve this we have introduced a Porting Tool. The main aim of this Porting Tool is to port fixes automatically with a few simple steps.
 
 # Where I can find it? 
-It's simple, just proceed to URL: [porting.engcom.dev.magento.com](http://porting.engcom.dev.magento.com/)
+It's simple, just proceed to URL: [porting.engcom.dev.magento.com](https://porting.engcom.dev.magento.com/)
 
 [[/images/porting-tool-screen-1.png|Porting Tool]]
 

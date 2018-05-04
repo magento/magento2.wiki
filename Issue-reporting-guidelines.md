@@ -14,7 +14,7 @@ Before creating an issue, please do the following:
 If you are sure that the problem you are experiencing is caused by a bug, file a new issue in a Github issue tracker following the recommendations below.
 
 ## Issue Template
-[Issue Reporting Template](https://github.com/magento/magento2/blob/2.2-develop/ISSUE_TEMPLATE.md) is a default placeholder for every new issue. We request you to follow its sections carefully, as it ensures passing of the `Gate 1` quickly (More information is available here: [Magento Issue Gates](https://github.com/magento/magento2/wiki/Magento-Issue-Gates)).
+[Issue Reporting Template](https://github.com/magento/magento2/blob/2.2-develop/.github/ISSUE_TEMPLATE.md) is a default placeholder for every new issue. We request you to follow its sections carefully, as it ensures passing of the `Gate 1` quickly (More information is available here: [Magento Issue Gates](https://github.com/magento/magento2/wiki/Magento-Issue-Gates)).
 
 Please note, that higher level of detail in the report increases chance that someone will be able to reproduce the issue. It is hard to advice on any problems which can not be replicated.
   

@@ -11,7 +11,7 @@ It's simple, just proceed to URL: [porting.engcom.dev.magento.com](https://porti
 * Choose Pull Request that you want to port.
 * Login using your own GitHub account. Tool will perform all actions using your token.
 * Paste Pull Request URL to field and press `Next` button.
-* Select target version for your port (Forward Port or Back Port).
+* Select target version for your port (Up Port or Back Port).
 * Verify all information on the last step.
 * Press the `Create Job` button. Pull Request porting job will be created and started shortly after.
 

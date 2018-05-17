@@ -10,7 +10,7 @@ Currently, Magento Contributor Assistant supports the following commands via **c
 
 ### Command
 Comment from [Community Maintainers](https://github.com/orgs/magento/teams/open-source-maintainers/members)
-or [EngCom Team](https://github.com/orgs/magento/teams/core-maintaine):<br/> 
+or [EngCom Team](https://github.com/orgs/magento/teams/core-maintainers/members):<br/> 
 `@magento-engcom-team give me test instance`
 
 ### Action

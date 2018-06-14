@@ -1,8 +1,8 @@
 In order to simplify the contribution process to the Magento 2 project, we have introduced an automated Magento Contributor Assistant. 
 
-Magento Contributor Assistant is a bot that currently runs on the magento/magento2 repository. It's job is to help automate different issue and pull request workflows.
+Magento Contributor Assistant is a bot that currently runs on the magento/magento2 repository. Its job is to help automate different issue and pull request workflows.
 
-Currently, the Magento Contributor Assistant is used to automatically deploy test instances on Magento's hosting based on a contributor's pull request. This gives a Github user a place to test their pull request easily. If the Magento Contributor Assistant does it's job well (i.e. if it's useful), more features may be added in the future.
+Currently, the Magento Contributor Assistant is used to automatically deploy test instances on Magento's hosting based on a contributor's pull request. This gives a Github user a place to test their pull request easily. If the Magento Contributor Assistant does its job well (i.e. if it's useful), more features may be added in the future.
 
 The Magento Contributor Assistant supports the following commands via **comments**:
 

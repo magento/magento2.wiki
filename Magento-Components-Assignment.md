@@ -1,7 +1,7 @@
 If you have any questions about architectural design of the components or you would like to discuss any significant changes in the components you can contact the following architects based on components assignment.
 
 
-If you can't reach the desired architect, please ask for help Community Engineering Team in slack [https://engcom.slack.com/](https://engcom.slack.com/) or email us engcom@magento.com
+If you can't reach the desired architect, please ask for help Community Engineering Team in slack [https://magentocommeng.slack.com/](https://magentocommeng.slack.com/) or email us engcom@magento.com
 
 
  Component Group | Component | Owner GitHub (slack)
@@ -63,9 +63,9 @@ Catalog | Module/AdvancedCatalog | [Kaplya, Anton](https://github.com/akaplya) (
 &nbsp; | Module/GroupedProduct | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
 &nbsp; | Module/GroupedProductStaging | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
 &nbsp; | Module/GroupedSharedCatalog | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
+&nbsp; | Module/Inventory* (WIP) | [Miniailo, Igor](https://github.com/maghamed) (@Igor Miniailo)
 &nbsp; | Module/LayeredNavigation | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
 &nbsp; | Module/LayeredNavigationStaging | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
-&nbsp; | Module/MultipleLocationInventory (WIP) | [Miniailo, Igor](https://github.com/maghamed) (@Igor Miniailo)
 &nbsp; | Module/ProductVideo | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
 &nbsp; | Module/ProductVideoStaging | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)
 &nbsp; | Module/Review | [Kaplya, Anton](https://github.com/akaplya) (@Anton Kaplya)

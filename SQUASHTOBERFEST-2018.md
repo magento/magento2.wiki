@@ -32,5 +32,8 @@ All pull requests submitted in October 2018 will be counted in the SQUASHTOBERFE
 ### In which Magento release will my fix be available?
 When your fix is merged there will be an automatic message added to the pull request stating the version of Magento that we aim to include your fix in.
 
+### Is this part of [Hacktoberfest](https://hacktoberfest.digitalocean.com/)?
+This event is run at the same time as [Hacktoberfest](https://hacktoberfest.digitalocean.com/) and has the same requirements on pull requests. This means if you register for Hacktoberfest and complete 5 pull requests you will be eligible for both SQUASHTOBERFEST and Hacktoberfest t-shirts.
+
 ### I have more questions, how do I get in contact? 
 Ask in the [#SQUASHTOBERFEST](https://magentocommeng.slack.com/messages/CD0109QP2) channel of the Community Engineering Slack. Or join us on Slack: http://tinyurl.com/engcom-signup 

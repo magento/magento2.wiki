@@ -8,23 +8,23 @@ The verification workflow was designed to keep the procedure as simple as possib
 
 The following terms help define the process:
 
-* `Reporter` – user who filed initial issue report.
-* `Contributor` – user who is working on the issue report to update and confirm report in accordance with all requirements.
-* `Automated Contributor Assistant` – non-human user that performs automatic checks and provides assistance to human users.
+* `Reporter` – User who filed initial issue report.
+* `Contributor` – User who is working on the issue report to update and confirm report in accordance with all requirements.
+* `Automated Contributor Assistant` – Non-human user that performs automatic checks and provides assistance to human users.
 * `Label` – GitHub label applied to the ticket.
 
 Label descriptions:
 
-* `Issue: Format is valid` – label assigned to the ticket when issue report content has all required fields. This label is only controlled by Automated Contributor Assistant.
-* `Issue: Format is not valid` – label meaning is opposed to `Issue: Format is valid` label. This label is only controlled by Automated Contributor Assistant.
-* `Issue: Clear description` – label assigned to the ticket when human proof-reads the issue report and confirms that it is meaningful and may be sufficient to reproduce the issue.
-* `Issue: Confirmed` – label assigned to the ticket when Contributor could reproduce it with at least one of active Magento release lines.
-* `Issue: Ready for work` – label assigned to the ticket by the Automated Contributor Assistant, when ticket was added to Magento's internal issue tracker.
-* `Issue: Cannot reproduce` – label assigned to the ticket when described issue is not reproducible by the described scenario.
-* `Issue: Not a bug` – label assigned to the ticket in cases when behavior described in the report is correct.
-* `Component: xxx` – multitude of labels indicating Magento components, which may be the origin of the issue. There is a specific label for each major component. For edge cases, `Component: Other` and `Component: Multiple` may be used.
-* `Reproduced on 2.x` - label indicating the release line, where contributor could reproduce the issue.
-* `Progress: needs update` – label indicating that reporter is pending response from reporter.
+* `Issue: Format is valid` – label assigned when the issue report content has all required [fields](https://github.com/magento/magento2/tree/2.3-develop/.github/ISSUE_TEMPLATE). This label is controlled by Automated Contributor Assistant.
+* `Issue: Format is not valid` – Label assigned when the issue report content does not match the [format](https://github.com/magento/magento2/tree/2.3-develop/.github/ISSUE_TEMPLATE) or content required for issues. This label is controlled by Automated Contributor Assistant.
+* `Issue: Clear Description` – Label assigned when human proof-reads the issue report and confirms that it is meaningful and may be sufficient to reproduce the issue.
+* `Issue: Confirmed` – Label assigned when the Contributor reproduced the issue with at least one of active Magento release lines.
+* `Issue: Ready for Work` – Label assigned by the Automated Contributor Assistant, when ticket was added to Magento's internal issue tracker.
+* `Issue: Cannot reproduce` – Label assigned when the described issue is not reproducible by the described scenario or reproduction steps.
+* `non-issue` – Label assigned when the described behavior in the report is correct, expected behavior and not an issue. <!-- was Issue: Not a bug -->
+* `Component: xxx` – Multitude of labels indicating Magento components that may be the origin of the issue. There is a specific label for each major component. For edge cases, `Component: Other` and `Component: Multiple` may be used. See [Magento Components Assignment](https://github.com/magento/magento2/wiki/Magento-Components-Assignment) for a list.
+* `Reproduced on 2.x` - Label indicating the release line where the contributor can reproduce the issue.
+* `Progress: needs update` – Label indicating that the issue is pending a response from the reporter.
 
 For additional labels, see the [Contributor's Guide](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#labels).
 
@@ -37,7 +37,7 @@ This workflow verifies a submitted issue is ready for development. By the end of
 3. [Verification](#verification) - Steps for verifying if the issue exists in all supported development branches.
 4. [Finalization](#finalization) - Steps for finalizing all content for the issue for developers to begin work.
 
-**Supporting the Process**: Working on an issue report as a reporter, contributor or developer is always a commitment. It is beneficial for every participating party to monitor activity and comments on the ticket during it's lifetime, and provide necessary information or insights. 
+**Supporting the Process**: Working on an issue report as a reporter, contributor, or developer is always a commitment. It is beneficial for every participating party to monitor activity and comments on the ticket during it's lifetime, and provide necessary information or insights. 
 
 ### Preparation
 

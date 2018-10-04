@@ -8,6 +8,8 @@ Over the year we have gathered your feedback, and we have decided to include QA 
 
 This year, if you submit 5 or more pull requests or validate 10 or more issues in the month of October, you will receive one of our #SQUASHTOBERFEST t-shirts.
 
+![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/squash2018.png)
+
 # How to join?
 1. Open the [Community Dashboard](https://github.com/magento/magento2/projects/13) and take an issue from the `TODO` column or find any unassigned [issue](https://github.com/magento/magento2/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+label%3A%22Issue%3A+Ready+for+Work%22) that interests you.
 2. If the issue is not assigned yet, add a comment to the issue with the hashtag, `#SQUASHTOBERFEST` and we will assign it to you.

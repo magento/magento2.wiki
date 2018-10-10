@@ -98,4 +98,4 @@ Steps for final review of issue for contributors/developers to work the issue.
 
 ## Questions and Discussion
 
-If you have any questions, feedback, or proposals for this workflow, please join the [Community Engineering Slack Workspace](https://tinyurl.com/engcom-signup). We have a [#backlog-maintainers](https://magentocommeng.slack.com/messages/CCV2S9P7S) channel specifically for these discussions.
+If you have any questions, feedback, or proposals for this workflow, please join the [Community Engineering Slack Workspace](https://tinyurl.com/engcom-slack). We have a [#backlog-maintainers](https://magentocommeng.slack.com/messages/CCV2S9P7S) channel specifically for these discussions.

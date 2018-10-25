@@ -6,7 +6,7 @@ Over the year we have gathered your feedback, and we have decided to include QA 
 
 # What can I get?
 
-This year, if you submit 5 or more pull requests or validate 10 or more issues in the month of October, you will receive one of our #SQUASHTOBERFEST t-shirts.
+This year, if you submit 5 or more pull requests or validate 10 or more issues in the month of October, you will receive one of our #SQUASHTOBERFEST t-shirts. 
 
 ![](https://raw.githubusercontent.com/wiki/magento-engcom/msi/images/squash2018.png)
 
@@ -36,6 +36,11 @@ When your fix is merged there will be an automatic message added to the pull req
 
 ### Is this part of [Hacktoberfest](https://hacktoberfest.digitalocean.com/)?
 This event is run at the same time as [Hacktoberfest](https://hacktoberfest.digitalocean.com/) and has the same requirements on pull requests. This means if you register for Hacktoberfest and complete 5 pull requests you will be eligible for both SQUASHTOBERFEST and Hacktoberfest t-shirts.
+
+You do not have to register for SQUASHTOBERFEST! Submitting PRs and completing ticket validation automatically earns you the t-shirt.
+
+### How do I get credit for both issues and PRs?
+You submit to earn up to 10 points. Submitted PRs count as 2 and Issues count as 1. If you submit 3 PRs and validate 4 issues, you have your 10 points! Every issue/PR counts from all Magento public repos for special projects, Magento 2 repo, and DevDocs.
 
 ### I have more questions, how do I get in contact? 
 Ask in the [#SQUASHTOBERFEST](https://magentocommeng.slack.com/messages/CD0109QP2) channel of the Community Engineering Slack. Or join us on Slack: http://tinyurl.com/engcom-slack

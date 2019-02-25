@@ -35,7 +35,6 @@ What do we test? We test each issue against latest versions from the last two mi
 We can add the following labels:
 * `Reproduced on 2.2.x` - the issue was reproduced on latest releases from 2.2 release line
 * `Reproduced on 2.3.x` - the issue was reproduced on latest releases from 2.2 release line
-* `Reproduced on develop` - the issue was reproduced on latest commit from `develop` branch
 * `Fixed in 2.2.x` - the issue already fixed in latest 2.2.x release
 * `Fixed in 2.3.x` - the issue already fixed in latest 2.2.x release
 * `Issue: Cannot Reproduce` - the issue is not reproducible on reported version

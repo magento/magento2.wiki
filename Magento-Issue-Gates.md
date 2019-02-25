@@ -33,10 +33,11 @@ What do we test? We test each issue against latest versions from the last two mi
 
 **Results**:
 We can add the following labels:
+* `Issue: Confirmed` - the issue is reproducible by provided `Steps to Reproduce`
 * `Reproduced on 2.2.x` - the issue was reproduced on latest releases from 2.2 release line
-* `Reproduced on 2.3.x` - the issue was reproduced on latest releases from 2.2 release line
+* `Reproduced on 2.3.x` - the issue was reproduced on latest releases from 2.3 release line
 * `Fixed in 2.2.x` - the issue already fixed in latest 2.2.x release
-* `Fixed in 2.3.x` - the issue already fixed in latest 2.2.x release
+* `Fixed in 2.3.x` - the issue already fixed in latest 2.3.x release
 * `Issue: Cannot Reproduce` - the issue is not reproducible on reported version
 
 ### Bug Fix

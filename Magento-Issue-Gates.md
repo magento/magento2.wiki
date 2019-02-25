@@ -9,9 +9,9 @@ The purpose of these gates is to identify core technical issues common to all re
 * _Expected Result_
 
 **Results**:
-* Label `G1 Passed` will be added if the issue passed automatic verification
-* Label `G1 Failed` will be added if the issue failed automatic format verification
-* Maintainer can fix the issue description and add missing information. Label `needs update` will be added. Reporter has 14 days to update the issue description; otherwise, we will close the issue.
+* Label `Issue: Format is valid` will be added if the issue passed automatic verification
+* Label `Issue: Format is not valid` will be added if the issue failed automatic format verification
+* Maintainer can fix the issue description and add missing information. Label `Progress: needs update` will be added. Reporter has 14 days to update the issue description; otherwise, we will close the issue.
 * Maintainer can update the issue description format if sufficient information is provided.
 
 ### Gate 2 - Manual Verification
@@ -23,25 +23,22 @@ The purpose of these gates is to identify core technical issues common to all re
 
 **Results**:
 * The Magento Team will review the issue to confirm that it has a meaningful description.
-* Once all requirements met, we’ll add the  `G2 Passed` label.
-* If the issue does not have a meaningful description, the maintainer will request additional information from the reporter. Label `needs update` will be added. The reporter has 14 days to update the issue description, otherwise, the issue will be closed.
+* Once all requirements met, we’ll add the  `Issue: Clear Description` label.
+* If the issue does not have a meaningful description, the maintainer will request additional information from the reporter. Label `Progress: needs update` will be added. The reporter has 14 days to update the issue description, otherwise, the issue will be closed.
 
 ### Gate 3 - Reproducing the Issue
 **Goal**: Reproduce the issue following `Steps to Reproduce` from the issue description.
 
-What do we test? We test each issue against latest versions from the last two minor releases (for example latest `2.1.x` release and latest `2.2.x` release) and on latest commit from `develop` branch
+What do we test? We test each issue against latest versions from the last two minor releases (for example latest `2.2.x` release and latest `2.3.x` release) and on latest commit from `develop` branch
 
 **Results**:
 We can add the following labels:
-* `Reproduced on 2.0.x` - the issue was reproduced on latest releases from 2.0 release line
-* `Reproduced on 2.1.x` - the issue was reproduced on latest releases from 2.1 release line
 * `Reproduced on 2.2.x` - the issue was reproduced on latest releases from 2.2 release line
+* `Reproduced on 2.3.x` - the issue was reproduced on latest releases from 2.2 release line
 * `Reproduced on develop` - the issue was reproduced on latest commit from `develop` branch
-* `Fixed in 2.0.x` - the issue already fixed in latest 2.0.x release
-* `Fixed in 2.1.x` - the issue already fixed in latest 2.1.x release
 * `Fixed in 2.2.x` - the issue already fixed in latest 2.2.x release
-* `Fixed in develop` - the issue already fixed in `develop` branch
-* `Can not Reproduce` - the issue is not reproducible on reported version
+* `Fixed in 2.3.x` - the issue already fixed in latest 2.2.x release
+* `Issue: Cannot Reproduce` - the issue is not reproducible on reported version
 
 ### Bug Fix
 If the issue was reproduced on `Gate 3`, we’ll create an internal `MAGETWO` ticket to track the progress of the issue. 

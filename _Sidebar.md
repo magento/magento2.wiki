@@ -10,6 +10,14 @@
 * [Porting code contributions across Magento versions](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#porting)
 * [Magento Porting Tool](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#porting-tool)
 
+### Community Projects
+* [Magento 2 Core](https://github.com/magento/magento2)
+* [https://github.com/magento/magento2](https://github.com/magento-engcom/msi)
+* [GraphQL](https://github.com/magento/graphql-ce/)
+* [Coding Standard](https://github.com/magento/magento-coding-standard)
+* [Asynchronous Import](https://github.com/magento/async-import/)
+* [DevDocs](https://github.com/magento/devdocs)
+
 ### Best Practises
 * [Technical guidelines](https://devdocs.magento.com/guides/v2.2/coding-standards/technical-guidelines.html)
 * [Backward compatible development](https://devdocs.magento.com/guides/v2.2/contributor-guide/backward-compatible-development/index.html)

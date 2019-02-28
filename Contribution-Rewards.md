@@ -1,1 +1,0 @@
-Content from this page moved to the corresponded section on [Magento DevDocs Code Contributions](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#points) page.

@@ -5,6 +5,7 @@
 * [Triage Wanted](https://github.com/magento/magento2/wiki/Triage-Wanted)
 
 ### Code Contributions
+* [Magento Community Portal](https://opensource.magento.com/)
 * [Commit Message Formatting](https://github.com/magento/magento2/wiki/Commit-Message-Formatting)
 * [Magento Contributor Assistant](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#contributor-assist)
 * [Porting code contributions across Magento versions](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#porting)

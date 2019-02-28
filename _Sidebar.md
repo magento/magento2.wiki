@@ -3,13 +3,13 @@
 * [Issues Processing Workflow](https://github.com/magento/magento2/wiki/GitHub-Issues-Processing-Workflow)
 * [Magento Issue Gates](https://github.com/magento/magento2/wiki/Magento-Issue-Gates)
 * [Triage Wanted](https://github.com/magento/magento2/wiki/Triage-Wanted)
-
+***
 ### Code Contributions
 * [Commit Message Formatting](https://github.com/magento/magento2/wiki/Commit-Message-Formatting)
 * [Magento Contributor Assistant](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#contributor-assist)
 * [Porting code contributions across Magento versions](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#porting)
 * [Magento Porting Tool](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#porting-tool)
-
+***
 ### Community Projects
 * [Magento 2 Core](https://github.com/magento/magento2)
 * [Multi Source Inventory](https://github.com/magento-engcom/msi)
@@ -17,7 +17,7 @@
 * [Coding Standard](https://github.com/magento/magento-coding-standard)
 * [Asynchronous Import](https://github.com/magento/async-import/)
 * [DevDocs](https://github.com/magento/devdocs)
-
+***
 ### Best Practises
 * [Technical guidelines](https://devdocs.magento.com/guides/v2.2/coding-standards/technical-guidelines.html)
 * [Backward compatible development](https://devdocs.magento.com/guides/v2.2/contributor-guide/backward-compatible-development/index.html)

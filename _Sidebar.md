@@ -12,7 +12,7 @@
 
 ### Community Projects
 * [Magento 2 Core](https://github.com/magento/magento2)
-* [https://github.com/magento/magento2](https://github.com/magento-engcom/msi)
+* [Multi Source Inventory](https://github.com/magento-engcom/msi)
 * [GraphQL](https://github.com/magento/graphql-ce/)
 * [Coding Standard](https://github.com/magento/magento-coding-standard)
 * [Asynchronous Import](https://github.com/magento/async-import/)

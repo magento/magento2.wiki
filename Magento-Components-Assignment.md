@@ -1,1 +1,0 @@
-Content from this page moved to the corresponded section on [Architect Component Assignments](https://github.com/magento/architecture/wiki/Component-Assignments) page.

@@ -10,6 +10,9 @@
 * [Porting code contributions across Magento versions](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#porting)
 * [Magento Porting Tool](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#porting-tool)
 
+### Best Practises
+* [Technical guidelines](https://devdocs.magento.com/guides/v2.2/coding-standards/technical-guidelines.html)
+* [Backward compatible development](https://devdocs.magento.com/guides/v2.2/contributor-guide/backward-compatible-development/index.html)
 ***
 * [Magento Community Portal](https://opensource.magento.com/)
 * [Contribution Rewards](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#points) 

@@ -13,4 +13,6 @@ Authentication enabled.
 
 If you need help, contact us at engcom@adobe.com and we will walk you through
 enrollment.
+
 ![Contributor Solution Partner](https://raw.githubusercontent.com/wiki/magento/magento2/images/4x/Contributor-Solution_Partner-stacked.png)
+***

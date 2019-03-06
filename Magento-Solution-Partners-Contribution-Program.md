@@ -1,4 +1,3 @@
-![Contributor Solution Partner](https://raw.githubusercontent.com/wiki/magento/magento2/images/4x/Contributor-Solution_Partner-stacked.png)
 Every active Solution Partner that is willing to collaborate is eligible to join the **Partner
 Contribution Rewards Program**. When joining, you start receiving program benefits:
 recognition through Magento's official communication channels, Magento Activity Points,
@@ -14,3 +13,4 @@ Authentication enabled.
 
 If you need help, contact us at engcom@adobe.com and we will walk you through
 enrollment.
+![Contributor Solution Partner](https://raw.githubusercontent.com/wiki/magento/magento2/images/4x/Contributor-Solution_Partner-stacked.png)

@@ -22,6 +22,10 @@
 * [Technical guidelines](https://devdocs.magento.com/guides/v2.2/coding-standards/technical-guidelines.html)
 * [Backward compatible development](https://devdocs.magento.com/guides/v2.2/contributor-guide/backward-compatible-development/index.html)
 ***
+### Contribution Programs
+* [For Solution Partners](https://github.com/magento/magento2/wiki/Magento-Solution-Partners-Contribution-Program)
+***
+
 ### Useful Links
 * [Magento Community Portal](https://opensource.magento.com/)
 * [Contribution Rewards](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#points) 

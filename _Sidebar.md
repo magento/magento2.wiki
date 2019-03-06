@@ -24,6 +24,7 @@
 ***
 ### Contribution Programs
 * [For Solution Partners](https://github.com/magento/magento2/wiki/Magento-Solution-Partners-Contribution-Program)
+* [For Technology Partners](https://github.com/magento/magento2/wiki/Magento-Technology-Partners-Contribution-Program)
 ***
 
 ### Useful Links

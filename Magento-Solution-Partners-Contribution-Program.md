@@ -1,4 +1,4 @@
-Every active Solution Partner that is willing to collaborate is eligible to join the **Partner
+Every active **Solution Partner** that is willing to collaborate is eligible to join the **Partner
 Contribution Rewards Program**. When joining, you start receiving program benefits:
 recognition through Magento's official communication channels, Magento Activity Points,
 Core Architect assistance, badges, Magento University rewards, and much more :gift:. 

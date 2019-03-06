@@ -1,0 +1,15 @@
+Every active Solution Partner that is willing to collaborate is eligible to join the **Partner
+Contribution Rewards Program**. When joining, you start receiving program benefits:
+recognition through Magento's official communication channels, Magento Activity Points,
+Core Architect assistance, badges, Magento University rewards, and much more :gift:. 
+
+### How do you join?
+1. Make sure all of your contributors have an active GitHub account with Two-Factor
+Authentication enabled.
+2. Create a list of your contributors and their GitHub accounts
+(github.com/accountname).
+3. Contact [:email:](mailto:engcom@adobe.com) engcom@adobe.com with the list and ask to join.
+4. :boom:After onboarding, in addition to Magento Open Source projects, you will get permissions to [Magento Commerce](https://github.com/magento/partners-magento2ee), [Magento B2B](https://github.com/magento/partners-magento2b2b) and [Page Builder](https://github.com/magento/magento2-page-builder) code repositories.  
+
+If you need help, contact us at engcom@adobe.com and we will walk you through
+enrollment.

@@ -1,7 +1,7 @@
 Every active **Technology Partner** that is willing to collaborate is eligible to join the Partner
 Contribution Rewards Program. When joining, you start receiving program benefits:
 recognition through Magento's official communication channels, free and discounted event
-tickets, Annual/Renew Fee discount, and much more :gift:. 
+tickets, Annual/Renew Fee discount, and much more :gift:. Find more details on our [blog post](https://community.magento.com/t5/Magento-DevBlog/Introducing-the-Technology-Partner-Contribution-Program/ba-p/120799)
 
 1. Make sure all of your contributors have an active GitHub account with Two-Factor
 Authentication enabled.

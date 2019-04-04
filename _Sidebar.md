@@ -3,6 +3,7 @@
 * [Issues Processing Workflow](https://github.com/magento/magento2/wiki/GitHub-Issues-Processing-Workflow)
 * [Magento Issue Gates](https://github.com/magento/magento2/wiki/Magento-Issue-Gates)
 * [Triage Wanted](https://github.com/magento/magento2/wiki/Triage-Wanted)
+* [Community Backlog](https://github.com/magento/magento2/wiki/Magento-Community-Backlog)
 ***
 ### Code Contributions
 * [Commit Message Formatting](https://github.com/magento/magento2/wiki/Commit-Message-Formatting)

@@ -43,11 +43,8 @@ This workflow verifies a submitted issue is ready for development. By the end of
 
 Steps for reviewing the issue, verifying reproduction steps, and assigning a contributor to work it.
 
-1. Contributor picks a ticket from the GitHub tracker which is not yet processed. This [[Link]](https://github.com/magento/magento2/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3A%22Issue%3A+Ready+for+Work%22+-label%3A%22Progress%3A+needs+update%22+-label%3A%22Issue%3A+Confirmed%22+) is the one of recommended filters. You can modify the filter as needed. 
-```
-is:issue is:open no:assignee -label:"Issue: Ready for Work" -label:"Progress: needs update" -label:"Issue: Confirmed"
-```
-2. A contributor reviews the list and selects an issue to begin processing.
+1. Contributor picks a ticket from the GitHub tracker which is not yet processed. The recomended tool is [Community Backlog](https://github.com/orgs/magento/projects/6) Dashboard.
+2. A contributor reviews the list from "Ready for QA" column and selects an issue to begin processing.
 3. After selecting the ticket, the contributor checks the description and reproduction steps. 
 4. When the contributor is ready to start processing the issue, the contributor should assign the ticket to himself. This indicates someone is actively working on the issue.
 

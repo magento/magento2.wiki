@@ -42,7 +42,7 @@ You can also contact us at grp-magento-communityengineering@adobe.com. Looking f
 
 ## Magento Processes / Tech / Standards
 
-[#appdesign[(https://magentocommeng.slack.com/messages/CBSL1DF8B) - Magento Architecture - [Wiki](https://github.com/magento/architecture/wiki) | [Repo](https://github.com/magento/architecture)
+[#appdesign](https://magentocommeng.slack.com/messages/CBSL1DF8B) - Magento Architecture - [Wiki](https://github.com/magento/architecture/wiki) | [Repo](https://github.com/magento/architecture)
 
 [#service-isolation](https://magentocommeng.slack.com/messages/CDJQFCLCQ) - Architecture Services Isolation, see Architecture repo for more
 

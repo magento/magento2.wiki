@@ -32,7 +32,7 @@ You can also contact us at grp-magento-communityengineering@adobe.com. Looking f
 
 [#japanese-localization](https://magentocommeng.slack.com/messages/CB3DG6HFH) - Japanese Localization - [Wiki](https://github.com/magento/magento2-jp/wiki) | [Repo](https://github.com/magento/magento2-jp)
 
-[#translations](https://magentocommeng.slack.com/messages/CD97DKBHS) - All localizations project - [CrowdIn](https://crowdin.com/project/magento-2)
+[#translations](https://magentocommeng.slack.com/messages/CD97DKBHS) - All localizations project - [Repo](https://github.com/magento-l10n/i18n) | [ZenHub](https://app.zenhub.com/workspaces/magento-translations-5c99555ca4ea8800015b6cfe/boards?repos=177026072,177652299,176778542,177020998,177020111,176780359&showPipelineDescriptions=false) | [CrowdIn](https://crowdin.com/project/magento-2)
 
 [#aep-launch](https://magentocommeng.slack.com/messages/CD4EGUYEB) - Adobe Experience Platform Launch integration - [Wiki](https://github.com/magento/aep-launch/wiki) | [Repo](https://github.com/magento/aep-launch)
 

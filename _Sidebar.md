@@ -7,11 +7,12 @@
 ***
 ### Code Contributions
 * [Commit Message Formatting](https://github.com/magento/magento2/wiki/Commit-Message-Formatting)
-* [Magento Contributor Assistant](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#contributor-assist)
+* [Magento Contributor Assistant](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#contributor-assist)
 * [Porting code contributions across Magento versions](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#porting)
-* [Magento Porting Tool](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#porting-tool)
+* [Magento Porting Tool](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#porting-tool)
 ***
 ### Community Projects
+* [Slack Channels](https://github.com/magento/magento2/wiki/Slack-Channels)
 * [Magento 2 Core](https://github.com/magento/magento2)
 * [Multi Source Inventory](https://github.com/magento-engcom/msi)
 * [GraphQL](https://github.com/magento/graphql-ce/)
@@ -19,9 +20,9 @@
 * [Asynchronous Import](https://github.com/magento/async-import/)
 * [DevDocs](https://github.com/magento/devdocs)
 ***
-### Best Practises
-* [Technical guidelines](https://devdocs.magento.com/guides/v2.2/coding-standards/technical-guidelines.html)
-* [Backward compatible development](https://devdocs.magento.com/guides/v2.2/contributor-guide/backward-compatible-development/index.html)
+### Best Practices
+* [Technical guidelines](https://devdocs.magento.com/guides/v2.3/coding-standards/technical-guidelines.html)
+* [Backward compatible development](https://devdocs.magento.com/guides/v2.3/contributor-guide/backward-compatible-development/index.html)
 ***
 ### Contribution Programs
 * [For Solution Partners](https://github.com/magento/magento2/wiki/Magento-Solution-Partners-Contribution-Program)

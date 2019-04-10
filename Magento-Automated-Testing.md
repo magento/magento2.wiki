@@ -7,3 +7,19 @@ Below there's information about all kinds of tests available currently.
 ## Semantic Version Checker
 
 Semantic Version Checker is a test that compares the changed code against the mainline and detects levels of changes
+
+## Functional Tests
+
+## Functional Tests with Sample Data
+
+## Unit Tests
+
+## Integration Tests
+
+## WebAPI Tests
+
+## Static Tests
+
+## Database Compare
+
+## Magento Component Health Index

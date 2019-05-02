@@ -10,7 +10,7 @@ Semantic Version Checker is a test that compares the changed code against the ma
 
 ## Functional Tests
 
-## Functional Tests with Sample Data
+## Sample Data Tests
 
 ## Unit Tests
 

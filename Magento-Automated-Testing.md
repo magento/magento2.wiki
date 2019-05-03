@@ -6,7 +6,7 @@ Below there's information about all kinds of tests available currently.
 
 ## Semantic Version Checker
 
-Semantic Version Checker is a test that compares the changed code against the mainline and detects levels of changes
+Semantic Version Checker is a test that compares the changed code against the mainline and detects levels of code changes. It shows a list of changes grouped by the class (level) of changes (MAJOR, MINOR, PATCH) with explanation of the change (Class was removed, [public] Method implementation changed, [private] Property has been removed etc.) The allowed level is PATCH.
 
 ## Functional Tests
 

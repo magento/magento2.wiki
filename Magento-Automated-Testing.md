@@ -11,6 +11,9 @@ Semantic Version Checker is a test that compares the changed code against the ma
 ## Functional Tests
 
 ## Sample Data Tests
+Sample Data Tests are functional tests that run on Magento with Sample Data included. Currently they include two kinds of tests:
+* Sample Data functional tests which check Magento functional behavior with Sample Data installed
+* Installation Functional tests which check Magento installation flow with Sample Data installed
 
 ## Unit Tests
 

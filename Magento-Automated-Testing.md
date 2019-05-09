@@ -7,6 +7,7 @@ Below there's information about all kinds of tests available currently.
 ## Semantic Version Checker
 
 Semantic Version Checker is a test that compares the changed code against the mainline and detects levels of code changes. It shows a list of changes grouped by the class (level) of changes (MAJOR, MINOR, PATCH) with explanation of the change (Class was removed, [public] Method implementation changed, [private] Property has been removed etc.) The allowed level is PATCH.
+Please see the [Backward Compatibility Development Guide](https://devdocs.magento.com/guides/v2.2/contributor-guide/backward-compatible-development/index.html) for more information
 
 ## Functional Tests
 Functional Tests are PHPUnit-based tests that check Magento functional behavior from the perspective of a user. They press buttons and links in browser, fill and submit forms, look and check what is displayed in the browser's window like real users.

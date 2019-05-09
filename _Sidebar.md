@@ -1,6 +1,6 @@
 ### Beginner's Guide
 
-* [Getting Started](https://github.com/magento-engcom/magento2/wiki/Getting-Started)
+* [Getting Started](https://github.com/magento/magento2/wiki/Getting-Started)
 * [Forking and Branching](https://github.com/magento/magento2/wiki/Forking-and-Branching)
 * [Working Issues and PRs](https://github.com/magento/magento2/wiki/Working-Issues-and-PRs)
 ***

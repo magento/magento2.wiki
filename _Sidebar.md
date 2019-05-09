@@ -1,3 +1,9 @@
+### Beginner's Guide
+
+* [Getting Started]
+* [Forking and Branching]
+* [Working Issues and PRs]
+***
 ### Issue Reporting
 * [Issue reporting guidelines](https://github.com/magento/magento2/wiki/Issue-reporting-guidelines)
 * [Issues Processing Workflow](https://github.com/magento/magento2/wiki/GitHub-Issues-Processing-Workflow)

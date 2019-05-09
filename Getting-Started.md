@@ -12,7 +12,7 @@ This guide will help you get started with the basics.
 
 1. Make sure you have a [GitHub account](https://github.com/signup/free) with [Two-Factor Authentication](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#two-factor) (2FA) to your account. Partners are required to add 2FA protection when contributing to Magento repositories.
 2. Sign the [Magento Contributor Agreement](https://magento.com/content/magento-contributor-agreement). You can also sign this with your first PR.
-3. [Fork a repo](https://github.com/magento-engcom/magento2ce/wiki/Forking-and-Branching#fork-a-repository): Magento 2 repository or other project repo.
+3. [Fork a repo](https://github.com/magento/magento2/wiki/Forking-and-Branching#fork-a-repository): Magento 2 repository or other project repo.
 4. Need some coding advice? Review coding guidelines in our DevDocs!
 
     - [Contributor Guide](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html)
@@ -21,7 +21,7 @@ This guide will help you get started with the basics.
 
 [[/images/begin-pr.png]]
 
-1. [Create a new branch](https://github.com/magento-engcom/magento2ce/wiki/Forking-and-Branching#create-a-branch) on your fork. Use a name that best describes the work, or references a GitHub issue number.
+1. [Create a new branch](https://github.com/magento/magento2/wiki/Forking-and-Branching#create-a-branch) on your fork. Use a name that best describes the work, or references a GitHub issue number.
 2. Code, develop, and work your issue. Enter meaningful commit messages.
 3. Push your branch to your fork to save work.
 4. When ready, create a PR to get reviews.

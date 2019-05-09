@@ -16,6 +16,7 @@
 * [Magento Contributor Assistant](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#contributor-assist)
 * [Porting code contributions across Magento versions](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#porting)
 * [Magento Porting Tool](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#porting-tool)
+* [Magento Automated Testing](https://github.com/magento/magento2/wiki/Magento-Automated-Testing)
 ***
 ### Community Projects
 * [Slack Channels](https://github.com/magento/magento2/wiki/Slack-Channels)

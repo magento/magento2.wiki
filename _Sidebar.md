@@ -1,7 +1,7 @@
 ### Beginner's Guide
 
 * [Getting Started]
-* [Forking and Branching]
+* [Forking and Branching](https://github.com/magento/magento2/wiki/Forking-and-Branching)
 * [Working Issues and PRs]
 ***
 ### Issue Reporting

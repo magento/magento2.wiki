@@ -1,0 +1,175 @@
+With a fork cloned, a branch created, you just need some issues and start working!
+
+## Finding issues to work
+
+As you find issues to work on, don't forget to check the wikis and DevDocs that may be available per project to get you started.
+
+### Magento 2 Core
+
+If looking for issues to work on, we have a verified set of issues available on the [Community Backlog](https://github.com/orgs/magento/projects/6). These are all issues you can work for the [Magento 2 Open Source repo](https://github.com/magento/magento2).
+
+Claim issues from the following columns:
+
+- **Ready for Dev**: Issues that were Confirmed (label `Issue: Confirmed`) and ready for development and Pull Request creation. All issues in this column are available and free to claim and work.
+- **Good First Issue**: Issues that are great for beginners new to Magento or contributing.
+
+Need a bit of help understanding the backlog? See the [backlog guide](https://github.com/magento/magento2/wiki/Magento-Community-Backlog). If you have any questions understanding the issues, join us in [#beginners](https://magentocommeng.slack.com/messages/CH8BGFX9D) Slack chat (or [self join](http://tinyurl.com/engcom-slack)).
+
+### Special projects
+
+Interested in a special project? Heard about PWA, MSI, GraphQL, Asynchronous API, B2B, Adobe integrations, etc and want to join?
+
+We have a great list!
+
+- Multi-Source Inventory - [Wiki](https://github.com/magento-engcom/msi/wiki) | [Repo](https://github.com/magento-engcom/msi) | [#msi](https://magentocommeng.slack.com/messages/C5FU5E2HY)
+
+- GraphQL - [Wiki](https://github.com/magento/graphql-ce/wiki) | [Repo](https://github.com/magento/graphql-ce) | [ZenHub](https://app.zenhub.com/workspaces/graphql-ce-5ac50492bdeaaf56b9c80e00/boards?milestones=Release%3A%202.3.2%232019-05-31&filterLogic=any&repos=128075669) | [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS)
+
+- Asynchronous API, Bulk API - [Wiki](https://github.com/magento/async-import/wiki) | [Repo](https://github.com/magento/async-import) | [#bulk-api](https://magentocommeng.slack.com/messages/C7Q7YQ1C3)
+
+- Progressive Web Apps - [Wiki](https://github.com/magento-research/pwa-studio/wiki) | [Repo](https://github.com/magento-research/pwa-studio) | [ZenHub](https://app.zenhub.com/workspaces/pwa-studio-5b23bf79d195c635a1a218ce/boards?repos=137249745) | [#pwa](https://magentocommeng.slack.com/messages/C71HNKYS2)
+
+- Japanese Localization - [Wiki](https://github.com/magento/magento2-jp/wiki) | [Repo](https://github.com/magento/magento2-jp) | [#japanese-localization](https://magentocommeng.slack.com/messages/CB3DG6HFH)
+
+- All localizations project - [Repo](https://github.com/magento-l10n/i18n) | [ZenHub](https://app.zenhub.com/workspaces/magento-translations-5c99555ca4ea8800015b6cfe/boards?repos=177026072,177652299,176778542,177020998,177020111,176780359&showPipelineDescriptions=false) | [CrowdIn](https://crowdin.com/project/magento-2) | [#translations](https://magentocommeng.slack.com/messages/CD97DKBHS)
+
+- DevDocs - [Repo](https://github.com/magento/devdocs) | [Contributing](https://github.com/magento/devdocs/blob/master/.github/CONTRIBUTING.md) | [#devdocs](https://magentocommeng.slack.com/messages/CAN932A3H)
+
+- Magento Architecture - [Wiki](https://github.com/magento/architecture/wiki) | [Repo](https://github.com/magento/architecture) | [#appdesign](https://magentocommeng.slack.com/messages/CBSL1DF8B) | Architecture Services Isolation [#service-isolation](https://magentocommeng.slack.com/messages/CDJQFCLCQ)
+
+- Coding Standards - [Wiki](https://github.com/magento/magento-coding-standard/wiki) | [Repo](https://github.com/magento/magento-coding-standard) | [#coding-standard](https://magentocommeng.slack.com/messages/CFC88F1C6)
+
+- Magento Functional Testing Framework - [Wiki](https://github.com/magento/magento2-functional-testing-framework/wiki) | [Repo](https://github.com/magento/magento2-functional-testing-framework) | [Test Conversions](https://github.com/magento/magento-functional-tests-migration/projects/1) | [#mftf](https://magentocommeng.slack.com/messages/C82DDUSNP)
+
+## Formatting commit messages
+
+Create your branch and start coding. While providing your contribution to the Magento code base it is important to accompany it with a meaningful commit message. A meaningful commit message is important to:
+
+- Help speed up the reviewing process
+- Help us write a good release note
+- Help future developers understand why a particular change was made
+
+We recommend including the GitHub issue number and title, as well as some additional comments that you feel are relevant. Adding the GitHub issue, your commit is automatically linked to this issue. Everyone can quickly see your commited work and the issue associated to it in GitHub.
+
+```
+magento/magento2#<issue-number>: <issue-title>
+- <additional comment>
+```
+
+For example:
+
+```
+magento/magento2#8618: Apply coupon code button issue on checkout
+- fixed issue with assigning coupon_code value from totals
+```
+
+### Tips on commits
+
+- If it feels hard to summarize what your commit is, then try splitting it into multiple commits.
+- If there is no GitHub issue, you can skip adding `magento/magento2#<issue-number>:` and just add a meaningful title.
+- If you are working on a community project, please update the issue part as appropriate. For example, Import Export work should be `magento-engcom/import-export-improvements#<issue-number>:`.
+
+More information: https://github.com/magento/magento2/wiki/Commit-Message-Formatting
+
+## Testing your code
+
+Don't forget about testing your code. The best way to test your code, is to consider how you write your code. We recommend reading the following:
+
+- [Writing testable code](https://devdocs.magento.com/guides/v2.3/test/unit/writing_testable_code.html)
+- [Architecture Guide](https://devdocs.magento.com/guides/v2.3/architecture/bk-architecture.html)
+- [Extension Best Practices](https://devdocs.magento.com/guides/v2.3/ext-best-practices/bk-ext-best-practices.html)
+
+You can search and find info in the [Magento DevDocs](https://devdocs.magento.com) to help you write and test your code!
+
+### Running unit tests
+
+To run all the unit tests via the command line you can use the following snippet from the Magento root directory:
+
+`./vendor/bin/phpunit -c dev/tests/unit/phpunit.xml.dist`
+
+Though you can also run specific directories or even specific test files by appending the information to the end of the command:
+
+```
+./vendor/bin/phpunit -c dev/tests/unit/phpunit.xml.dist app/code/Example/Module/Test/Unit
+./vendor/bin/phpunit -c dev/tests/unit/phpunit.xml.dist app/code/Example/Module/Test/Unit/SampleTest.php
+```
+
+More information: https://devdocs.magento.com/guides/v2.3/test/unit/unit_test_execution.html
+
+### Running integrations tests
+
+Before you can use the Magento integration test framework, you must prepare the test environment. Prerequisites for the test environment include the following:
+
+* A dedicated integration test database
+* The test framework database configuration
+* The PHPUnit configuration matches the purpose of the integration test execution
+
+#### Testing database
+
+Using the following MySQL you can create a database for your integration tests. Please replace the example database, username, and password with something that matches your requirements and conventions.
+
+```
+CREATE DATABASE magento_integration_tests;
+GRANT ALL ON magento_integration_tests.* TO 'magento2_test_user'@'localhost' IDENTIFIED BY 'ftYx4pm6^x9.&^hB';
+```
+
+Once you have the database setup you will need to create your configuration file. This lives under the folder `dev/tests/integration/etc`. Here you can find a template configuration file `install-config-mysql.php.dist`. Create a copy of this file without the `.dist` suffix with the appropriate configuration options. For example:
+
+```
+<?php
+
+return [
+    'db-host' => 'localhost',
+    'db-user' => 'magento2_test_user',
+    'db-password' => 'ftYx4pm6^x9.&^hB',
+    'db-name' => 'magento_integration_tests',
+    'db-prefix' => '',
+    'backend-frontname' => 'backend',
+    'admin-user' => \Magento\TestFramework\Bootstrap::ADMIN_NAME,
+    'admin-password' => \Magento\TestFramework\Bootstrap::ADMIN_PASSWORD,
+    'admin-email' => \Magento\TestFramework\Bootstrap::ADMIN_EMAIL,
+    'admin-firstname' => \Magento\TestFramework\Bootstrap::ADMIN_FIRSTNAME,
+    'admin-lastname' => \Magento\TestFramework\Bootstrap::ADMIN_LASTNAME,
+    'amqp-host' => 'localhost',
+    'amqp-port' => '5672',
+    'amqp-user' => 'guest',
+    'amqp-password' => 'guest',
+];
+```
+
+#### Command line
+
+To run the integration tests via the command line you will first need to be inside the integration test folder.
+
+`cd dev/tests/integration`
+
+You can then run all the integration test by calling the phpunit bin file that is in the vendor folder.
+
+`../../../vendor/bin/phpunit`
+
+Again like the unit tests your can run a folder of tests or even single test file with the following
+
+```
+../../../vendor/bin/phpunit ../../../app/code/Acme/Example/Test/Integration
+../../../vendor/bin/phpunit ../../../app/code/Acme/Example/Test/Integration/ExampleTest.php
+```
+
+More information: https://devdocs.magento.com/guides/v2.3/test/integration/integration_test_execution.html
+
+### Writing and running MFTF tests
+
+[Magento Functional Test Framework](https://devdocs.magento.com/mftf/docs/introduction.html) (MFTF)
+
+## Submitting PRs
+
+1. Open your forked repository in GitHub.
+2. Click Pull requests on the right, and then click **New pull request**.
+
+     [[/images/pr.png]]
+
+3. Ensure that you are creating a PR to the one of following branches: magento:2.3-develop or magento:2.2-develop. We accept PRs to these branches only.
+4. Review the changes, then click **Create pull request**.
+5. Fill out the PR form. Include the number for any GitHub Issue(s) for the PR. We recommend completely filling out the PR form to help code reviewers and Maintainers!
+6. Click **Create pull request** again to submit the PR. That’s it!
+
+After submitting your PR, you can find it in the [Magento 2 Pull Requests](https://github.com/magento/magento2/pulls?q=is%3Aopen+is%3Apr) or the PRs for your special project. Your PR undergoes automated testing, and if it passes, the Community Engineering Team considers it for inclusion in the Magento 2 core. If some tests fail, please review the responses and update with commits.

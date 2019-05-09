@@ -44,16 +44,16 @@ We recommend that you create a new branch for each bug or feature that you will 
 
 1. Checkout the branch you would like to use as the basis for your branch:
 
-  ```
-  $ git checkout 2.3-develop
-  ```
+    ```
+    $ git checkout 2.3-develop
+    ```
 
 2. Create and switch to a new branch.
 
-  ```
-  $ git checkout -b feature-branch
-  Switched to a new branch "feature-branch"
-  ```
+    ```
+    $ git checkout -b feature-branch
+    Switched to a new branch "feature-branch"
+    ```
 
 You are ready to start coding!
 
@@ -61,7 +61,7 @@ You are ready to start coding!
 
 As mentioned before, your fork will quickly become outdated as more community and Magento written fixes are merged into the main repository. To keep your fork updated, you will need to add the original repository that you have forked as a second remote.
 
-To see what remotes you currently have in place run:
+To see what remotes you currently have run this command:
 
 ```
 git remote --v
@@ -89,10 +89,10 @@ upstream git@github.com:magento/magento2.git (fetch)
 upstream git@github.com:magento/magento2.git (push)
 ```
 
-To keep the main branch (currently `2.3-develop`) up-to-date, you have two options.
+To keep the main branch (currently `2.3-develop`) updated, you have two options.
 
-- Fetch and merge the main branch.
-- Create your local main branch to track the upstream version and then fetch and pull.
+- [Fetch and merge the main branch.](#fetch-and-merge-the-main-branch)
+- [Create your local main branch to track the upstream version and then fetch and pull.](#local-branch-tracking-of-upstream)
 
 
 ### Fetch and merge the main branch

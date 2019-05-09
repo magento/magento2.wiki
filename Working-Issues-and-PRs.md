@@ -158,7 +158,76 @@ More information: https://devdocs.magento.com/guides/v2.3/test/integration/integ
 
 ### Writing and running MFTF tests
 
-[Magento Functional Test Framework](https://devdocs.magento.com/mftf/docs/introduction.html) (MFTF)
+Great thanks to Tom Erskine, Community Testing Guru, for his incredible help and info for this section. For his complete guide, see [MFTF Process](https://github.com/magento-engcom/msi/wiki/MFTF-Process-and-Increase-of-Automated-Test-Coverage) in the MSI repo.
+
+We also strongly recommend the incredible DevDocs: [Magento Functional Test Framework](https://devdocs.magento.com/mftf/docs/introduction.html) (MFTF). These tests use Selenium and require a few extra steps to prepare.
+
+#### Get Started
+
+To get started, complete all steps here to prepare your Magento install and set up MFTF: [DevDocs Getting Started](https://devdocs.magento.com/mftf/docs/getting-started.html).
+
+Run the Selenium Server:
+1. Download the latest Selenium Server Standalone JAR: https://www.seleniumhq.org/download/
+2. Download a Selenium web driver for your web browser into the same directory that contains the Selenium server.
+3. Add the directory with the web driver to PATH.
+4. Run the Selenium server in terminal (or other command line interface):
+
+      ```
+      java -jar <path_to_selenium_directory>/selenium-server-standalone-<version>.jar
+      ```
+#### Prepare your repo
+
+This is a rough list of steps to get ready.
+
+1. CD to the **acceptance** test directory of your Magento install:
+
+    ```
+    cd [PATH_TO_MAGENTO]/dev/tests/acceptance
+    ```
+
+2. Install the dependencies:
+
+    ```
+    composer install
+    ```
+
+3. Build the project:
+
+    ```
+    ./vendor/bin/robo build:project
+    ```
+
+4. Locate and open the **.env** file.
+5. Fill in the minimal necessary details:
+
+   ```sh
+   #Magento Base url. It should include `index.php/` if rewrites rules are not enabled.
+   MAGENTO_BASE_URL=http://mageto.url/
+
+   #Magento backend route name
+   MAGENTO_BACKEND_NAME=admin
+
+   #admin username
+   MAGENTO_ADMIN_USERNAME=admin
+
+   #admin password
+   MAGENTO_ADMIN_PASSWORD=admin123
+   ```
+
+6. Generate the tests:
+
+    ```
+    ./vendor/bin/robo generate:tests
+    ```
+
+#### Run MFTF Tests
+
+To run a group of tests:
+
+    ```
+    cd [PATH_TO_MAGENTO]/dev/tests/acceptance
+    ./vendor/bin/robo group
+    ```
 
 ## Submitting PRs
 

@@ -10,7 +10,7 @@ This guide will help you get started with the basics.
 
 [[/images/begin-start.png]]
 
-1. Make sure you have a [GitHub account](https://github.com/signup/free) with [Two-Factor Authentication](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#two-factor) (2FA) setup up on your account. Partners are required to add 2FA protection when contributing to Magento repositories.
+1. Make sure you have a [GitHub account](https://github.com/signup/free). We also recommend adding [Two-Factor Authentication](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#two-factor) (2FA) to protect your account. (Working for a Magento Partner? You will need 2FA protection when contributing to Magento repositories.)
 2. Sign the [Magento Contributor Agreement](https://magento.com/content/magento-contributor-agreement). You can also sign this with your first PR.
 3. [Fork a repo](https://github.com/magento/magento2/wiki/Forking-and-Branching#fork-a-repository): Magento 2 repository or other project repo.
 4. Need some coding advice? Review coding guidelines in our DevDocs!

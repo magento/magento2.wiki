@@ -8,7 +8,7 @@ You can also contact us at engcom@adobe.com. Looking for a project? Check the [C
 
 ## General Channels
 
-[#general](https://magentocommeng.slack.com/messages/C4YS78WE6) - Community wide discussions 
+[#general](https://magentocommeng.slack.com/messages/C4YS78WE6) - Community wide discussions
 
 [#announcements](https://magentocommeng.slack.com/messages/C7FA71S3V) - News on meetings, releases, etc.
 
@@ -54,13 +54,13 @@ You can also contact us at engcom@adobe.com. Looking for a project? Check the [C
 
 ## Other Magento Channels
 
-[#devdocs](https://magentocommeng.slack.com/messages/CAN932A3H) - Magento Documentation for DevDocs and MerchDocs - [Repo](https://github.com/magento/devdocs) | [Contributing](https://github.com/magento/devdocs/blob/master/.github/CONTRIBUTING.md)
+[#devdocs](https://magentocommeng.slack.com/messages/CAN932A3H) and [#merchdocs](https://magentocommeng.slack.com/messages/CJP33CEKY) - Magento Documentation for DevDocs and MerchDocs - [Repo](https://github.com/magento/devdocs) | [Contributing](https://github.com/magento/devdocs/blob/master/.github/CONTRIBUTING.md)
 
 [#cloud](https://magentocommeng.slack.com/messages/C8CBB6K9V) - Magento Commerce Cloud for ece-tools and general discussion - [Repo](https://github.com/magento/ece-tools)
 
 [#marketplace](https://magentocommeng.slack.com/messages/C7SL5CGDN) - Magento Marketplace, Extentions Quality Program, etc
 
-[#mom](https://magentocommeng.slack.com/messages/CBNUN8RC5) - Magento Order Managment 
+[#mom](https://magentocommeng.slack.com/messages/CBNUN8RC5) - Magento Order Managment
 
 [#deployment](https://magentocommeng.slack.com/messages/C78T00UT0) - Deployment Tools, Flows etc
 

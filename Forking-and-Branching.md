@@ -77,7 +77,7 @@ origin git@github.com:username/magento2.git (push)
 To add the original repository as an upstream remote, run this command:
 
 ```
-git remote add git@github.com:magento/magento2.git
+git remote add upstream git@github.com:magento/magento2.git
 ```
 
 Now when your run `git remote --v` you should see:

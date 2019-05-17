@@ -94,6 +94,7 @@ To keep the main branch (currently `2.3-develop`) updated, you have two options.
 - [Fetch and merge the main branch.](#fetch-and-merge-the-main-branch)
 - [Create your local main branch to track the upstream version and then fetch and pull.](#local-branch-tracking-of-upstream)
 
+You can also watch [this video](https://www.youtube.com/watch?v=mJDCL0uzIpY) for additional information.
 
 ### Fetch and merge the main branch
 

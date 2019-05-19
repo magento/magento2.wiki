@@ -89,7 +89,7 @@ Steps for final review of issue for contributors/developers to work the issue.
 
 ## Tips and tricks
 
-* If you need a proper testing environment, a verification instance with limited capabilities may be [requested](https://github.com/magento/magento2/wiki/Magento-Contributor-Assistant) from the Automated Contributor Assistant.
+* If you need a proper testing environment, a verification instance with limited capabilities may be [requested](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#contributor-assist) from the Automated Contributor Assistant.
 * In most of the cases, we don't recommend verifying issues on older patch versions, even if it was supplied in the preconditions. Generally, fixes can only be provided with the next patch version, and not with any of the older patches.
 * Always follow the [Code of Conduct](https://github.com/magento/magento2/blob/2.3-develop/.github/CODE_OF_CONDUCT.md) in issue comments and discussions.
 

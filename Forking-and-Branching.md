@@ -1,6 +1,6 @@
 Before you start working on code and creating PRs, you need to fork and branch. This page will help get you started!
 
-If you need more help with Git commands and concepts:
+If you need more help with Git commands and concepts, see the [Git documentation](https://git-scm.com/doc).
 
 
 ## Fork the repository

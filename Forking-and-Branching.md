@@ -2,6 +2,10 @@ Before you start working on code and creating PRs, you need to fork and branch. 
 
 If you need more help with Git commands and concepts, see the [Git documentation](https://git-scm.com/doc).
 
+* [Fork the repository](#fork-the-repository)
+* [Create a branch](#create-a-branch)
+* [Sync your fork](#sync-your-fork)
+
 
 ## Fork the repository
 When contributing to the Magento2 repository and special projects, we require that you use a fork for your branches and code. A fork a copy of the current state of a code base into your users repository list, note that forks are not automatically updated but we will cover this in (link for how to keep your fork updated section).

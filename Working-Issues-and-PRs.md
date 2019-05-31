@@ -1,5 +1,10 @@
 With a fork cloned, a branch created, you just need some issues and start working!
 
+* [Finding issues to work](#finding-issues-to-work)
+* [Formatting commit messages](#formatting-commit-messages)
+* [Testing your code](#testing-your-code)
+* [Submitting PRs](#submitting-prs)
+
 ## Finding issues to work
 
 As you find issues to work on, don't forget to check the wikis and DevDocs that may be available per project to get you started.

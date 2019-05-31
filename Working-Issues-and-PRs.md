@@ -10,7 +10,7 @@ If looking for issues to work on, we have a verified set of issues available on 
 
 [[/images/info.png]] Make sure the ticket does not have currently assigned contributors or links to PRs. These issues may be in-progress.
 
-**For first time contributors**: You may not be able to assign yourself to an issue until you join the Magento organization. When you submit a PR the first time, you will get an invite to join the Magento organization!
+[[/images/contributor-sm.png]] **For first time contributors**: You may not be able to assign yourself to an issue until you join the Magento organization. When you submit a PR the first time, you will get an invite to join the Magento organization!
 
 Claim issues from the following columns:
 
@@ -53,7 +53,7 @@ Create your branch and start coding. While providing your contribution to the Ma
 - Help us write a good release note
 - Help future developers understand why a particular change was made
 
-We recommend including the GitHub issue number and title, as well as some additional comments that you feel are relevant. Adding the GitHub issue, your commit is automatically linked to this issue. Everyone can quickly see your commited work and the issue associated to it in GitHub.
+We recommend including the GitHub issue number and title, as well as some additional comments that you feel are relevant. Adding the GitHub issue, your commit is automatically linked to this issue. Everyone can quickly see your committed work and the issue associated to it in GitHub.
 
 ```
 magento/magento2#<issue-number>: <issue-title>
@@ -245,21 +245,27 @@ To run a group of tests:
 5. Fill out the PR form. Include the number for any GitHub Issue(s) for the PR. We recommend completely filling out the PR form to help code reviewers and Maintainers!
 6. Click **Create pull request** again to submit the PR. That’s it!
 
-**For first time contributors only:** After the PR is created, you should see a new comment on your PR inviting you to the Magento organization. After accepting the invitation, you can assign claim the issue associated to your PR!
+[[/images/contributor-sm.png]] **For first time contributors only:** After the PR is created, you should see two comments to complete:
 
-After submitting your PR, you can find it in the [Magento 2 Pull Requests](https://github.com/magento/magento2/pulls?q=is%3Aopen+is%3Apr) or the PRs for your special project. 
+* Fill out and digitally sign the CLA license. This is required for merging PRs to Magento.
+* Accept the invite to the Magento organization. After accepting the invitation, you can assign claim issues (including the one associated to your PR)!
+
+After submitting your PR, you can find it in the [Magento 2 Pull Requests](https://github.com/magento/magento2/pulls?q=is%3Aopen+is%3Apr) or the PRs for your special project.
 
 ### PR Process
-Your PR undergoes reviews and testing by Maintainers and the Community Engineering Team before merging. 
+Your PR undergoes reviews and testing by Maintainers and the Community Engineering Team before merging.
 
 [[/images/info.png]] Please keep watching for feedback on your PR! Reviewers may respond asking for code changes. Or tests may fail requiring additional changes.
 
 What happens to your PR:
 
-1. Tests run against your PR. 
-1. A series of tests run agains your PR. In your PR, click the **Checks** tab. 
-1. Review the checks to ensure they have successfully passed. These checks should show Succeeded.
-1. If you have issues, debug and update your code. Push commits with comments best describing updates. 
+1. Tests run against your PR.
+1. A series of tests run against your PR. In your PR, click the **Checks** tab. 
+1. Review the checks to ensure they have successfully passed. These checks should show [[/images/succeeded.png]].
+
+    [[/images/pr-checks.png]]
+
+1. If you have issues, debug and update your code. Push commits with comments best describing updates.
 1. A Maintainer reviews the PR and either requests additional changes or approves the PR. If additional changes are needed, finish those for an additional review.
 1. After the PR is approved it is tested, stabilized, and delivered to the mainline by the Magento Community Engineering team. 
 

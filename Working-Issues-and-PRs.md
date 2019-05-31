@@ -264,13 +264,12 @@ Your PR undergoes reviews and testing by Maintainers and the Community Engineeri
 
 What happens to your PR:
 
-1. Tests run against your PR.
-1. A series of tests run against your PR. In your PR, click the **Checks** tab. 
+1. A series of checks run against your PR checking semantic versions, database, integration and functional tests, webAPI tests, and more. In your PR, click the **Checks** tab. 
 1. Review the checks to ensure they have successfully passed. These checks should show [[/images/succeeded.png]].
 
     [[/images/pr-checks.png]]
 
-1. If you have issues, debug and update your code. Push commits with comments best describing updates.
+1. If you have issues, review the failed tests and update your code. Push commits with comments best describing updates.
 1. A Maintainer reviews the PR and either requests additional changes or approves the PR. If additional changes are needed, finish those for an additional review.
 1. After the PR is approved it is tested, stabilized, and delivered to the mainline by the Magento Community Engineering team. 
 

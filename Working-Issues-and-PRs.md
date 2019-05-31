@@ -8,6 +8,8 @@ As you find issues to work on, don't forget to check the wikis and DevDocs that 
 
 If looking for issues to work on, we have a verified set of issues available on the [Community Backlog](https://github.com/orgs/magento/projects/6). These are all issues you can work for the [Magento 2 Open Source repo](https://github.com/magento/magento2).
 
+[[/images/info.png]] Make sure the ticket does not have currently assigned contributors or links to PRs. These issues may be in-progress.
+
 Claim issues from the following columns:
 
 - **Ready for Dev**: Issues that were Confirmed (label `Issue: Confirmed`) and ready for development and Pull Request creation. All issues in this column are available and free to claim and work.
@@ -19,7 +21,7 @@ Need a bit of help understanding the backlog? See the [backlog guide](https://gi
 
 Interested in a special project? Heard about PWA, MSI, GraphQL, Asynchronous API, B2B, Adobe integrations, etc and want to join?
 
-We have a great list!
+We have a great list! The following is a short list, see the [full list here](https://github.com/magento/magento2/wiki/Slack-Channels#special-project-channels).
 
 - Multi-Source Inventory - [Wiki](https://github.com/magento-engcom/msi/wiki) | [Repo](https://github.com/magento-engcom/msi) | [#msi](https://magentocommeng.slack.com/messages/C5FU5E2HY)
 
@@ -241,4 +243,13 @@ To run a group of tests:
 5. Fill out the PR form. Include the number for any GitHub Issue(s) for the PR. We recommend completely filling out the PR form to help code reviewers and Maintainers!
 6. Click **Create pull request** again to submit the PR. That’s it!
 
-After submitting your PR, you can find it in the [Magento 2 Pull Requests](https://github.com/magento/magento2/pulls?q=is%3Aopen+is%3Apr) or the PRs for your special project. Your PR undergoes automated testing, and if it passes, the Community Engineering Team considers it for inclusion in the Magento 2 core. If some tests fail, please review the responses and update with commits.
+After submitting your PR, you can find it in the [Magento 2 Pull Requests](https://github.com/magento/magento2/pulls?q=is%3Aopen+is%3Apr) or the PRs for your special project. 
+
+### PR Process
+Your PR undergoes reviews and testing by Maintainers and the Community Engineering Team before merging. 
+
+[[/images/info.png]] Please keep watching for feedback on your PR! Reviewers may respond asking for code changes. Or tests may fail requiring additional changes.
+
+What happens to your PR:
+
+1. 

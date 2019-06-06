@@ -20,6 +20,10 @@ You can also contact us at engcom@adobe.com. Looking for a project? Check the [C
 
 [#github](https://magentocommeng.slack.com/messages/C7KB93M32) - Questions and answers around GitHub issues and Pull Requests. See also our [Contributor Guide](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html) for info on processes and labels.
 
+[#donut-be-a-stranger](https://magentocommeng.slack.com/messages/CASLZ0BP0/) - To get to know people in the Magento community. The donut app will pair people in this channel and suggest having a 15 min call in the week to get to know each other. You will get a new pairing every 2 weeks.
+
+[#diversity-inclusion](https://magentocommeng.slack.com/messages/CAM6HN7AM) - To work together to increase diversity and inclusion in the Magento community.
+
 ## Special Project Channels
 
 [#msi](https://magentocommeng.slack.com/messages/C5FU5E2HY) - Multi-Source Inventory - [Wiki](https://github.com/magento-engcom/msi/wiki) | [Repo](https://github.com/magento-engcom/msi)

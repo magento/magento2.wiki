@@ -42,8 +42,6 @@ You can also contact us at engcom@adobe.com. Looking for a project? Check the [C
 
 [#adobe-stock](https://magentocommeng.slack.com/messages/CJLSYEPFA) - Adobe Stock Integration - [Wiki](https://github.com/magento/adobe-stock-integration/wiki) | [Repo](https://github.com/magento/adobe-stock-integration)
 
-[#import-export](https://magentocommeng.slack.com/messages/C7EU3RALQ) - Import Export Improvements - [Wiki](https://github.com/magento-engcom/import-export-improvements/wiki) | [Repo](https://github.com/magento-engcom/import-export-improvements)
-
 [#payment-improvements](https://magentocommeng.slack.com/messages/C8MSFSK1N) - Updates and improvements to Payments - [Wiki](https://github.com/magento/payment-improvements/wiki) | [Repo](https://github.com/magento/payment-improvements)
 
 ## Magento Processes / Tech / Standards

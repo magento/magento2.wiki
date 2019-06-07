@@ -30,7 +30,7 @@ You can also contact us at engcom@adobe.com. Looking for a project? Check the [C
 
 [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) - GraphQL - [Wiki](https://github.com/magento/graphql-ce/wiki) | [Repo](https://github.com/magento/graphql-ce) | [ZenHub](https://app.zenhub.com/workspaces/graphql-ce-5ac50492bdeaaf56b9c80e00/boards?milestones=Release%3A%202.3.2%232019-05-31&filterLogic=any&repos=128075669)
 
-[#bulk-api](https://magentocommeng.slack.com/messages/C7Q7YQ1C3) - Asynchronous API, Bulk API - [Wiki](https://github.com/magento/async-import/wiki) | [Repo](https://github.com/magento/async-import)
+[#async-import](https://magentocommeng.slack.com/messages/C7Q7YQ1C3) - Asynchronous API, Bulk API - [Wiki](https://github.com/magento/async-import/wiki) | [Repo](https://github.com/magento/async-import)
 
 [#pwa](https://magentocommeng.slack.com/messages/C71HNKYS2) - Progressive Web Apps - [Wiki](https://github.com/magento-research/pwa-studio/wiki) | [Repo](https://github.com/magento-research/pwa-studio) | [ZenHub](https://app.zenhub.com/workspaces/pwa-studio-5b23bf79d195c635a1a218ce/boards?repos=137249745)
 

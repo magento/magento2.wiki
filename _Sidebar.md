@@ -2,6 +2,7 @@
 
 * [Getting Started](https://github.com/magento/magento2/wiki/Getting-Started)
 * [Forking and Branching](https://github.com/magento/magento2/wiki/Forking-and-Branching)
+* [Working with commits](https://github.com/magento/magento2/wiki/Working-with-commits)
 * [Working Issues and PRs](https://github.com/magento/magento2/wiki/Working-Issues-and-PRs)
 * [Community Maintainers](https://github.com/magento/magento2/wiki/Community-Maintainers)
 ***

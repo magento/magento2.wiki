@@ -14,7 +14,7 @@
 * [Community Backlog](https://github.com/magento/magento2/wiki/Magento-Community-Backlog)
 ***
 ### Code Contributions
-* [Commit Message Formatting](https://github.com/magento/magento2/wiki/Commit-Message-Formatting)
+* [Working with commits](https://github.com/magento/magento2/wiki/Working-with-commits)
 * [Magento Contributor Assistant](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#contributor-assist)
 * [Porting code contributions across Magento versions](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#porting)
 * [Magento Porting Tool](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#porting-tool)

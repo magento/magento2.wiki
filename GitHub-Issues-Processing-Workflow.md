@@ -69,7 +69,7 @@ Steps for verifying if the issue exists in all supported development branches: 2
 1. Contributor checks if the issue exists on the `2.3-develop` branch with a clean installation, configured by described preconditions, following the exact reproduction steps. 
 
     * If the described behavior **was** reproduced, the contributor should apply the `Reproduced on 2.3` label to the ticket, indicating that issue was reproduced and specific version. 
-    * If the issue **was not** reproducible with `2.3-develop`, the contributor should test on the `2.2-develop` branch on a clean installation. 
+    * If the issue **was not** reproducible with `2.3-develop`, the contributor should close the issue and **stop verification process here!**
     * If the issue **was not** reproduced with both versions, add the label `Issue: Cannot reproduce` to the ticket and add a comment describing the verification process should be added. Ticket may then be closed or assigned as `Progress: needs update` depending on the expected result.  
 2. If steps required to reproduce were different from the initially described reproduction steps, update the ticket description with the actual information.
 3. Based on the verification flow, add at least one or more `Component: xxx` labels to the issue. See [Magento Components Assignment](https://github.com/magento/magento2/wiki/Magento-Components-Assignment) for a list. Use your best judgment to determine the components affected.

@@ -15,7 +15,9 @@ If looking for issues to work on, we have a verified set of issues available on 
 
 [[/images/info.png]] Make sure the ticket does not have currently assigned contributors or links to PRs. These issues may be in-progress.
 
-[[/images/contributor-sm.png]] **For first time contributors**: You may not be able to assign yourself to an issue until you join the Magento organization. When you submit a PR the first time, you will get an invite to join the Magento organization!
+[[/images/contributor-sm.png]] **For first time contributors**: You may not be able to assign yourself to an issue until you join the Magento organization. You have two options:
+- When you submit a PR the first time, you will get an invite to join the Magento organization!
+- When you just put comment into an issue with text `@magento I am working on it`, you will get an invitation as well
 
 Claim issues from the following columns:
 

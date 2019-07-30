@@ -26,7 +26,7 @@ Label descriptions:
 * `Reproduced on 2.x` - Label indicating the release line where the contributor can reproduce the issue.
 * `Progress: needs update` – Label indicating that the issue is pending a response from the reporter.
 
-For additional labels, see the [Contributor's Guide](https://devdocs.magento.com/guides/v2.2/contributor-guide/contributing.html#labels).
+For additional labels, see the [Contributor's Guide](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#labels).
 
 ## Ticket Verification Workflow
 
@@ -64,7 +64,7 @@ Steps for validating the issue format and all information provided checks out: d
 
 ### Verification
 
-Steps for verifying if the issue exists in all supported development branches: 2.3-develop and 2.2-develop and apply all correct labels. Be advised, we only accept pull requests for 2.3-develop and 2.2-develop (if the fix is applied to 2.3-develop first). 
+Steps for verifying in supported development branches: `2.3-develop` and apply all correct labels. Be advised, we only accept pull requests for `2.3-develop`. 
 
 1. Contributor checks if the issue exists on the `2.3-develop` branch with a clean installation, configured by described preconditions, following the exact reproduction steps. 
 

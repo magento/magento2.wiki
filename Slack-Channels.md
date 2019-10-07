@@ -2,7 +2,7 @@
 
 Link to the Magento Community Engineering Slack: https://magentocommeng.slack.com
 
-Want to join? Use this self signup link: https://tinyurl.com/magento-engcom-slack
+Want to join? Use this self signup link: https://opensource.magento.com/slack
 
 You can also contact us at engcom@adobe.com. Looking for a project? Check the [Community Engineering Portal](https://opensource.magento.com/), with a meeting [calendar](https://opensource.magento.com/community-calendar)!
 

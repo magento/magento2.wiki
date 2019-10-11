@@ -26,7 +26,7 @@ You can also contact us at engcom@adobe.com. Looking for a project? Check the [C
 
 ## Special Project Channels
 
-[#msi](https://magentocommeng.slack.com/messages/C5FU5E2HY) - Multi-Source Inventory - [Wiki](https://github.com/magento-engcom/msi/wiki) | [Repo](https://github.com/magento-engcom/msi)
+[#msi](https://magentocommeng.slack.com/messages/C5FU5E2HY) - Magento Inventory - [Wiki](https://github.com/magento/inventory/wiki) | [Repo](https://github.com/magento-engcom/msi)
 
 [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) - GraphQL - [Wiki](https://github.com/magento/graphql-ce/wiki) | [Repo](https://github.com/magento/graphql-ce) | [ZenHub](https://app.zenhub.com/workspaces/graphql-ce-5ac50492bdeaaf56b9c80e00/boards?milestones=Release%3A%202.3.2%232019-05-31&filterLogic=any&repos=128075669)
 

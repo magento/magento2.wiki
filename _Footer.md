@@ -1,2 +1,2 @@
-Interested in becoming a Magento Contributor? [Click here](http://tinyurl.com/engcom-slack) to join our Slack workspace!
+Interested in becoming a Magento Contributor? [Click here](https://opensource.magento.com/slack) to join our Slack workspace!
 Then come say hi in #general, follow the #announcements, and browse to find more cool channels!

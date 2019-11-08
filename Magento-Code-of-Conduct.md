@@ -26,6 +26,7 @@ advances
 * Public or private harassment
 * Publishing others' private information, such as a physical or electronic
   address, without explicit permission
+* Using community platforms for advertising commercial products or services
 * Other conduct which could reasonably be considered inappropriate in a
   professional setting
 
@@ -36,9 +37,9 @@ behavior and are expected to take appropriate and fair corrective action in
 response to any instances of unacceptable behavior.
 
 Project maintainers have the right and responsibility to remove, edit, or
-reject comments, commits, code, wiki edits, issues, and other contributions
-that are not aligned to this Code of Conduct, or to ban temporarily or
-permanently any contributor for other behaviors that they deem inappropriate,
+reject comments, commits, code, wiki edits, issues, chat messages and other
+contributions that are not aligned to this Code of Conduct, or to ban temporarily
+or permanently any contributor for other behaviors that they deem inappropriate,
 threatening, offensive, or harmful.
 
 ## Scope

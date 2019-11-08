@@ -6,6 +6,10 @@ Want to join? Use this self signup link: https://opensource.magento.com/slack
 
 You can also contact us at engcom@adobe.com. Looking for a project? Check the [Community Engineering Portal](https://opensource.magento.com/), with a meeting [calendar](https://opensource.magento.com/community-calendar)!
 
+# Code of Conduct
+
+By joining this Slack space, you agree to abide by the [Magento Code of Conduct](https://github.com/magento/magento2/wiki/Magento-Code-of-Conduct).
+
 ## General Channels
 
 [#general](https://magentocommeng.slack.com/messages/C4YS78WE6) - Community wide discussions

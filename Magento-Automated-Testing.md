@@ -36,7 +36,7 @@ WebAPI Tests are functional tests that check the behavior of Magento Web API end
 Static Tests are set of different checks that analyze each single file of Magento code base separately. Most of them analyze the whole Magento code base whereas some run only against the change set. They include:
 * Static Integration tests (PHPUnit-based) which check the consistency of Magento instance without installation (configuration files, DB schemes etc.)
 * Static Legacy Tests which check Magento code doesn't contain any deprecated approaches and patterns.
-* Static PHP, LESS, JS, TS Code Style tests which check Magento source code against the best practices of programming style (Code style, Mess detector, Copy/Paste detector)
+* Static PHP, LESS, JS, TS, HTML, GraphQL Code Style tests which check Magento source code against the best practices of programming style (Code style, Mess detector, Copy/Paste detector)
 * Static Sanity Check which tests Magento code against dictionary of forbidden words.
 * Static Conflicts Check which tests Magento code doesn't contain duplicate file paths between Magento editions and bundle extensions.
 
@@ -47,6 +47,7 @@ Database Compare is a test which compares DB schema and data between freshly ins
 * Upgrade from the latest pre-previous minor release to previous minor release, and the to the PR code (e.g. 2.2.x => 2.3.x => 2.4-based PR code)
 * Upgrade from the latest pre-previous minor release directly to the PR code with sample data (e.g. 2.2.x => 2.4-based PR code)
 * Upgrade from the latest pre-previous minor release to previous minor release, and the to the PR code with sample data (e.g. 2.2.x => 2.3.x => 2.4-based PR code)
+When testing Magento code with extensions or just extensions, the test installs them on a resulting Magento instance (both on freshly installed Magento instance and upgraded one).
 
 ## Magento Component Health Index
 

@@ -42,7 +42,7 @@ More information: https://help.github.com/en/articles/fork-a-repo
 We recommend that you create a new branch for each bug or feature that you will work. You want to create your branch from a specific repo branch based on the work you are doing:
 
 - For a **feature**, your branch should be created from the latest version branch. Currently, this branch is 2.4-develop.
-- For a **bug fix**, your branch should be created from the appropriate release line you are fixing. For example, a bug fix for v2.4.x should be 2.4-develop. And a fix for a 2.2 bug should be 2.2-develop.
+- For a **bug fix**, your branch should be created from the appropriate release line you are fixing. For example, a bug fix for v2.4.x should be 2.4-develop.
 
 ### To create the branch:
 

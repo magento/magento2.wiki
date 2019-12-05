@@ -15,8 +15,8 @@ The following terms help define the process:
 
 Label descriptions:
 
-* `Issue: Format is valid` – label assigned when the issue report content has all required [fields](https://github.com/magento/magento2/tree/2.3-develop/.github/ISSUE_TEMPLATE). This label is controlled by Automated Contributor Assistant.
-* `Issue: Format is not valid` – Label assigned when the issue report content does not match the [format](https://github.com/magento/magento2/tree/2.3-develop/.github/ISSUE_TEMPLATE) or content required for issues. This label is controlled by Automated Contributor Assistant.
+* `Issue: Format is valid` – label assigned when the issue report content has all required [fields](https://github.com/magento/magento2/tree/2.4-develop/.github/ISSUE_TEMPLATE). This label is controlled by Automated Contributor Assistant.
+* `Issue: Format is not valid` – Label assigned when the issue report content does not match the [format](https://github.com/magento/magento2/tree/2.4-develop/.github/ISSUE_TEMPLATE) or content required for issues. This label is controlled by Automated Contributor Assistant.
 * `Issue: Clear Description` – Label assigned when human proof-reads the issue report and confirms that it is meaningful and may be sufficient to reproduce the issue.
 * `Issue: Confirmed` – Label assigned when the Contributor reproduced the issue with at least one of active Magento release lines.
 * `Issue: Ready for Work` – Label assigned by the Automated Contributor Assistant, when ticket was added to Magento's internal issue tracker.
@@ -53,7 +53,7 @@ Steps for reviewing the issue, verifying reproduction steps, and assigning a con
 Steps for validating the issue format and all information provided checks out: described steps to reproduce are valid, expected behavior is valid, configuration described in preconditions is valid.
 
 1. When the issue is entered, the Automated Contributor Assistant automatically checks the format and assigns one of the following labels after review: `Issue: Format is valid` or `Issue: Format is not valid`.
-2. If the format is not valid (receives `Issue: Format is not valid`), the contributor should read the report carefully and edit the issue to better match one of the required [templates](https://github.com/magento/magento2/tree/2.3-develop/.github/ISSUE_TEMPLATE). The contributor edits the report content to comply with requirements. 
+2. If the format is not valid (receives `Issue: Format is not valid`), the contributor should read the report carefully and edit the issue to better match one of the required [templates](https://github.com/magento/magento2/tree/2.4-develop/.github/ISSUE_TEMPLATE). The contributor edits the report content to comply with requirements.
 3. After saving any changes, the Automated Contributor Assistant runs again and updates the format label (usually less than one minute). 
 4. A contributor can select the issue and review all information, reproduction steps, etc. If the information is incomplete, the contributor requests more information from the reporter and applies the label `Progress: needs update`. All work pauses on this ticket until the reporter provides more information. 
 5. If the ticket has enough information, the contributor analyzes the problem described in the ticket: described steps to reproduce are valid, expected behavior is valid, configuration described in preconditions is valid. 
@@ -64,13 +64,12 @@ Steps for validating the issue format and all information provided checks out: d
 
 ### Verification
 
-Steps for verifying in supported development branches: `2.3-develop` and apply all correct labels. Be advised, we only accept pull requests for `2.3-develop`. 
+Steps for verifying issues in `2.4-develop` branch and apply all correct labels. Be advised, we only accept pull requests for `2.4-develop`.
 
-1. Contributor checks if the issue exists on the `2.3-develop` branch with a clean installation, configured by described preconditions, following the exact reproduction steps. 
+1. Contributor checks if the issue exists on the `2.4-develop` branch with a clean installation, configured by described preconditions, following the exact reproduction steps.
 
-    * If the described behavior **was** reproduced, the contributor should apply the `Reproduced on 2.3` label to the ticket, indicating that issue was reproduced and specific version. 
-    * If the issue **was not** reproducible with `2.3-develop`, the contributor should close the issue and **stop verification process here!**
-    * If the issue **was not** reproduced with both versions, add the label `Issue: Cannot reproduce` to the ticket and add a comment describing the verification process should be added. Ticket may then be closed or assigned as `Progress: needs update` depending on the expected result.  
+    * If the described behavior **was** reproduced, the contributor should apply the `Reproduced on 2.4` label to the ticket, indicating that issue was reproduced and specific version.
+    * If the issue **was not** reproducible with `2.4-develop`, the contributor should close the issue and **stop verification process here!**
 2. If steps required to reproduce were different from the initially described reproduction steps, update the ticket description with the actual information.
 3. Based on the verification flow, add at least one or more `Component: xxx` labels to the issue. See [Magento Components Assignment](https://github.com/magento/magento2/wiki/Magento-Components-Assignment) for a list. Use your best judgment to determine the components affected.
 
@@ -91,7 +90,7 @@ Steps for final review of issue for contributors/developers to work the issue.
 
 * If you need a proper testing environment, a verification instance with limited capabilities may be [requested](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#contributor-assist) from the Automated Contributor Assistant.
 * In most of the cases, we don't recommend verifying issues on older patch versions, even if it was supplied in the preconditions. Generally, fixes can only be provided with the next patch version, and not with any of the older patches.
-* Always follow the [Code of Conduct](https://github.com/magento/magento2/blob/2.3-develop/.github/CODE_OF_CONDUCT.md) in issue comments and discussions.
+* Always follow the [Code of Conduct](https://github.com/magento/magento2/blob/2.4-develop/.github/CODE_OF_CONDUCT.md) in issue comments and discussions.
 
 ## Questions and Discussion
 

@@ -41,15 +41,15 @@ More information: https://help.github.com/en/articles/fork-a-repo
 
 We recommend that you create a new branch for each bug or feature that you will work. You want to create your branch from a specific repo branch based on the work you are doing:
 
-- For a **feature**, your branch should be created from the latest version branch. Currently, this branch is 2.3-develop.
-- For a **bug fix**, your branch should be created from the appropriate release line you are fixing. For example, a bug fix for v2.3.x should be 2.3-develop. And a fix for a 2.2 bug should be 2.2-develop.
+- For a **feature**, your branch should be created from the latest version branch. Currently, this branch is 2.4-develop.
+- For a **bug fix**, your branch should be created from the appropriate release line you are fixing. For example, a bug fix for v2.4.x should be 2.4-develop. And a fix for a 2.2 bug should be 2.2-develop.
 
 ### To create the branch:
 
 1. Checkout the branch you would like to use as the basis for your branch:
 
     ```
-    $ git checkout 2.3-develop
+    $ git checkout 2.4-develop
     ```
 
 2. Create and switch to a new branch.
@@ -93,7 +93,7 @@ upstream git@github.com:magento/magento2.git (fetch)
 upstream git@github.com:magento/magento2.git (push)
 ```
 
-To keep the main branch (currently `2.3-develop`) updated, you have two options.
+To keep the main branch (currently `2.4-develop`) updated, you have two options.
 
 - [Fetch and merge the main branch.](#fetch-and-merge-the-main-branch)
 - [Create your local main branch to track the upstream version and then fetch and pull.](#local-branch-tracking-of-upstream)
@@ -108,16 +108,16 @@ To fetch the upstream you can run:
 git fetch upstream
 ```
 
-Then checkout your main branch, currently 2.3-develop.
+Then checkout your main branch, currently 2.4-develop.
 
 ```
-git checkout 2.3-develop
+git checkout 2.4-develop
 ```
 
 Now you can merge to upstream version of this branch into your branch:
 
 ```
-git merge upstream/2.3-develop
+git merge upstream/2.4-develop
 ```
 
 ### Local branch tracking of upstream
@@ -125,15 +125,13 @@ git merge upstream/2.3-develop
 To create a local branch to track the upstream, you can define the tracking branch as an extra parameter when creating the branch on the command-line:
 
 ```
-git checkout -b 2.3-develop upstream/2.3-develop
+git checkout -b 2.4-develop upstream/2.4-develop
 ```
 
 Now once you have fetched the latest changes to upstream, check if your local branch is behind the upstream version. Run this command:
 
 ```
 git branch -v
-
-2.3-develop 19fcb92 [behind 50] Merge pull request #4147 from magento-pangolin/MQE-1536-2.3
 ```
 
 More information: https://help.github.com/en/articles/syncing-a-fork

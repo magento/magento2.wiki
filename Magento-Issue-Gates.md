@@ -29,15 +29,14 @@ The purpose of these gates is to identify core technical issues common to all re
 ### Gate 3 - Reproducing the Issue
 **Goal**: Reproduce the issue following `Steps to Reproduce` from the issue description.
 
-What do we test? We test each issue against latest versions from the last two minor releases (for example latest `2.2.x` release and latest `2.3.x` release) and on latest commit from `develop` branch
+What do we test? We test each issue against the latest `2.4-develop` branch.
 
 **Results**:
 We can add the following labels:
 * `Issue: Confirmed` - the issue is reproducible by provided `Steps to Reproduce`
-* `Reproduced on 2.2.x` - the issue was reproduced on latest releases from 2.2 release line
-* `Reproduced on 2.3.x` - the issue was reproduced on latest releases from 2.3 release line
-* `Fixed in 2.2.x` - the issue already fixed in latest 2.2.x release
+* `Reproduced on 2.4.x` - the issue was reproduced on latest releases from 2.4 release line
 * `Fixed in 2.3.x` - the issue already fixed in latest 2.3.x release
+* `Fixed in 2.4.x` - the issue already fixed in latest 2.4.x release
 * `Issue: Cannot Reproduce` - the issue is not reproducible on reported version
 
 ### Bug Fix

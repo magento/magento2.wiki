@@ -217,7 +217,7 @@ To run a group of tests:
 
      [[/images/pr.png]]
 
-3. Ensure that you are creating a PR to the one of following branches: magento:2.3-develop or magento:2.2-develop. We accept PRs to these branches only.
+3. Ensure that you are creating a PR to the magento:2.4-develop.
 4. Review the changes, then click **Create pull request**.
 5. Fill out the PR form. Include the number for any GitHub Issue(s) for the PR. We recommend completely filling out the PR form to help code reviewers and Maintainers!
 6. Click **Create pull request** again to submit the PR. That’s it!

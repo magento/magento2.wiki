@@ -39,6 +39,6 @@ We will complete all merges and labeling of your PR. When the PR merges, you [re
 
 ## Connecting with Community!
 
-If you have any questions, join us in [#beginners](https://magentocommeng.slack.com/messages/CH8BGFX9D) Slack chat. If you are not on our slack, [click here](http://tinyurl.com/engcom-slack) to join. Or join our weekly Monday beginners call which you can find in our [calendar](https://opensource.magento.com/community-calendar).
+If you have any questions, join us in [#beginners](https://magentocommeng.slack.com/messages/CH8BGFX9D) Slack chat. If you are not on our slack, [click here](https://opensource.magento.com/slack) to join. Or join our weekly Monday beginners call which you can find in our [calendar](https://opensource.magento.com/community-calendar).
 
 Need to find a project? Check out the [Slack Channels](https://github.com/magento/magento2/wiki/Slack-Channels) (with listed project info) and the [Open Source Portal](https://opensource.magento.com/).

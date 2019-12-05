@@ -24,7 +24,7 @@ Claim issues from the following columns:
 - **Ready for Dev**: Issues that were Confirmed (label `Issue: Confirmed`) and ready for development and Pull Request creation. All issues in this column are available and free to claim and work.
 - **Good First Issue**: Issues that are great for beginners new to Magento or contributing.
 
-Need a bit of help understanding the backlog? See the [backlog guide](https://github.com/magento/magento2/wiki/Magento-Community-Backlog). If you have any questions understanding the issues, join us in [#beginners](https://magentocommeng.slack.com/messages/CH8BGFX9D) Slack chat (or [self join](http://tinyurl.com/engcom-slack)).
+Need a bit of help understanding the backlog? See the [backlog guide](https://github.com/magento/magento2/wiki/Magento-Community-Backlog). If you have any questions understanding the issues, join us in [#beginners](https://magentocommeng.slack.com/messages/CH8BGFX9D) Slack chat (or [self join](https://opensource.magento.com/slack)).
 
 ### Special projects
 

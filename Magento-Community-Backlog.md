@@ -27,7 +27,7 @@ Review the issues and feel free to assignee it to you, and start working on it. 
 
 ### Good First Issue
 
-This column contains Issues that are great for beginners new to Magento or contributing. If you have any questions, join us in [#beginners](https://magentocommeng.slack.com/messages/CH8BGFX9D) Slack chat (or [self join](http://tinyurl.com/engcom-slack)).
+This column contains Issues that are great for beginners new to Magento or contributing. If you have any questions, join us in [#beginners](https://magentocommeng.slack.com/messages/CH8BGFX9D) Slack chat (or [self join](https://opensource.magento.com/slack)).
 
 Review the issues and feel free to assignee it to you, and start working on it. The issue moves to the Dev in Progress column.
 

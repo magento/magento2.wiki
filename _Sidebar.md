@@ -19,10 +19,9 @@
 * [Magento Automated Testing](https://github.com/magento/magento2/wiki/Magento-Automated-Testing)
 ***
 ### Community Projects
-* [Slack Channels](https://github.com/magento/magento2/wiki/Slack-Channels)
+* [Slack Channels](https://opensource.magento.com/slack-channels)
 * [Magento 2 Core](https://github.com/magento/magento2)
-* [Multi Source Inventory](https://github.com/magento-engcom/msi)
-* [GraphQL](https://github.com/magento/graphql-ce/)
+* [Multi Source Inventory](https://github.com/magento/inventory)
 * [Coding Standard](https://github.com/magento/magento-coding-standard)
 * [Asynchronous Import](https://github.com/magento/async-import/)
 * [DevDocs](https://github.com/magento/devdocs)

@@ -17,6 +17,7 @@
 * [Working with commits](https://github.com/magento/magento2/wiki/Working-with-commits)
 * [Magento Contributor Assistant](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#contributor-assist)
 * [Magento Automated Testing](https://github.com/magento/magento2/wiki/Magento-Automated-Testing)
+* [Pull Request Dashboard](https://github.com/magento/magento2/wiki/Pull-Requests-Dashboard)
 ***
 ### Community Projects
 * [Slack Channels](https://opensource.magento.com/slack-channels)

@@ -1,10 +1,10 @@
 ## Pull Requests Dashboard Transitions
 
 ### Legend:
-:white_check_mark: - Allowed to move manually on the board or by corresponded labels. Pull Request approve will be dismissed.<br><br>
-:heavy_check_mark: - Allowed to move manually on the board or by corresponded labels. Pull Request approve will not be dismissed.<br><br>
-:large_blue_circle: - `Approve` action. Manually move not allowed (`Pull Request` -> `Files Changed` -> `Review Changes` -> `Approve` )<br><br>
-:red_circle: - `Request changes` action. Manually move not allowed (`Pull Request` -> `Files Changed` -> `Review Changes` -> `Request changes` )
+:white_check_mark: - Allowed to be moved manually on the board or by corresponded labels. Pull Request approve will be dismissed.<br><br>
+:heavy_check_mark: - Allowed to be moved manually on the board or by corresponded labels. Pull Request approve will not be dismissed.<br><br>
+:large_blue_circle: - `Approve` action. Manual move is not allowed (`Pull Request` -> `Files Changed` -> `Review Changes` -> `Approve` )<br><br>
+:red_circle: - `Request changes` action. Manual move is not allowed (`Pull Request` -> `Files Changed` -> `Review Changes` -> `Request changes` )
 
 ***
 <sub>**From / Where**</sub>|<sub>**To do**</sub>|<sub>**In progress**</sub>|<sub>**Waiting related**</sub>|<sub>**On hold**</sub>|<sub>**Changes requested**</sub>|<sub>**Ready for QA**</sub>|<sub>**QA in progress**</sub>|<sub>**Extended testing**</sub>|<sub>**To approve**</sub>|<sub>**Pending approval**</sub>|<sub>**Merge in progress**</sub>

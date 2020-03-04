@@ -25,7 +25,7 @@ Third, the pre-production code will be released via Composer or repo.magento.com
 **Instructions to successfully download the Beta code:**
 * Please use the MageID associated with the Magento Commerce license or Partner license (same MageID used to sign the Beta Agreement). For more details on how to use Composer, please click [here](https://devdocs.magento.com/guides/v2.3/install-gde/composer.html). For troubleshooting accessing Beta code, please read this.
 
-* Lastly, we ask you to please provide your feedback and comments via Github after installing and using the code.
+* Lastly, we ask you to please provide your feedback and comments via the private Beta Github after installing and using the code.
 
 For more information about this program, please visit our [FAQ](https://partnermarketing.magento.com/ResourceFiles/a0561841-fc67-49e6-ba64-5fe41228da23.pdf), For additional questions, please email us at: magebeta@adobe.com 
 

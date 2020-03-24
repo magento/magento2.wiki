@@ -1,6 +1,6 @@
 ## Overview
 
-The main goal of the [Community Dashboard](https://github.com/orgs/magento/projects/6) is to reflect and automatically manage Issues statuses and progress related to the magento/magento2 public repository.
+The main goal of the [Community Dashboard](https://github.com/magento/magento2/projects/20) is to reflect and automatically manage Issues statuses and progress related to the magento/magento2 public repository.
 
 The dashboard provides issue support for:
 * Specialists who work on the Issue Confirmation track (it is reproducible and has all required information in the description)
@@ -9,7 +9,7 @@ The dashboard provides issue support for:
 
 ## Dashboard Columns and Issue Logic
 
-The [Community Dashboard](https://github.com/orgs/magento/projects/6) has several columns. Each column has specific automation logic based on Issue conditions such as labels, assignee, etc. As issues are entered and worked, a non-human user(or bot) moves Issue Cards on the board through the columns.
+The [Community Dashboard](https://github.com/magento/magento2/projects/20) has several columns. Each column has specific automation logic based on Issue conditions such as labels, assignee, etc. As issues are entered and worked, a non-human user(or bot) moves Issue Cards on the board through the columns.
 Each column has specific logic to determine where issues go.
 
 Review the following to best understand how to work on Issues.

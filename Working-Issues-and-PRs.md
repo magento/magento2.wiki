@@ -11,7 +11,7 @@ As you find issues to work on, don't forget to check the wikis and DevDocs that 
 
 ### Magento 2 Core
 
-If looking for issues to work on, we have a verified set of issues available on the [Community Backlog](https://github.com/orgs/magento/projects/6). These are all issues you can work for the [Magento 2 Open Source repo](https://github.com/magento/magento2).
+If looking for issues to work on, we have a verified set of issues available on the [Community Backlog](https://github.com/magento/magento2/projects/20). These are all issues you can work for the [Magento 2 Open Source repo](https://github.com/magento/magento2).
 
 [[/images/info.png]] Make sure the ticket does not have currently assigned contributors or links to PRs. These issues may be in-progress.
 
@@ -245,4 +245,4 @@ What happens to your PR:
 1. A Maintainer reviews the PR and either requests additional changes or approves the PR. If additional changes are needed, finish those for an additional review.
 1. After the PR is approved it is tested, stabilized, and delivered to the mainline by the Magento Community Engineering team. 
 
-You can track your PR status in the [Pull Request Dashboard](https://github.com/orgs/magento/projects/5).
+You can track your PR status in the [Pull Request Dashboard](https://github.com/magento/magento2/projects/21).

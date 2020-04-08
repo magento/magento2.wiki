@@ -1,5 +1,3 @@
-# Magento 2.4.0 Delivery Rules
-
 Due to the upcoming 2.4.0 Magento release, we introduce the rules that describe what type of changes will be delivered to 2.4.0 (Current 2.4-develop branch). 
 
 All changes that violate the rules will be delivered to the 2.4.1 release and will be merged to 2.4-develop branch at May 1.

@@ -151,7 +151,15 @@ Response example:
 
 
 # Backlog Board structure
-TBD
+| Column Name | Description |
+| ------------- |-------------| 
+| Ready for Grooming | TBD |
+| Ready for Development | TBD |
+| Good First Issue | TBD |
+| Dev In Progress | TBD |
+| Pull Request In Progress | TBD |
+| Done | TBD |
+
 
 # Backlog Board permissions
 TBD

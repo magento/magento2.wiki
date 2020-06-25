@@ -162,7 +162,8 @@ Response example:
 
 
 # Backlog Board permissions
-TBD
+Only members of the GitHub team (project backlog team) \<repository-name\>-team has permissions to move cards on the board manually. All actions from non-team memebers will be automatically reverted.
+If you are managing backlog (see manual actions in **Backlog board automation rules**), please make sure that you are a member of project backlog owners team
 
 # Backlog board automation rules
 TBD

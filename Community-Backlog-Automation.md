@@ -168,7 +168,16 @@ TBD
 TBD
 
 # Pull Requests Dashboard structure
-TBD
+| Column Name | Description |
+| ------------- |-------------| 
+| Work in Progress | TBD |
+| Ready for Review | TBD |
+| Review in Progress | TBD |
+| Changes Requested | TBD |
+| On Hold | TBD |
+| Acceptance Testing | TBD |
+| Ready for Delivery | TBD |
+| Done | TBD |
 
 # Pull Requests Dashboard automation rules
 TBD

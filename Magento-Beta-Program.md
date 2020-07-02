@@ -19,7 +19,7 @@ Second, to provide your feedback on the Beta and receive important updates about
   
   1. If you are already in the Magento partner program we’ll give the GitHub users access to our private repo once the Beta NDA is signed. No need to do anything else. 
 
-If you are not in the partner program already please complete the following:
+If you are not in the partner contribution program already please complete the following:
 
   1. Make sure all of your contributors have an active GitHub account with Two-Factor Authentication enabled.
   2. Provide a maintainer GitHub username and we'll provide that user ability to add additional users associated to the parent company who signed the NDA (github.com/accountname).

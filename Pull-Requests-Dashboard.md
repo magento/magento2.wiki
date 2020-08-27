@@ -20,3 +20,6 @@
 <sub>**To approve**</sub>|:white_check_mark:|:white_check_mark:|:large_blue_circle:|:white_check_mark:|:red_circle:|:large_blue_circle:| | | |:white_check_mark:|  
 <sub>**Pending approval**</sub>|:white_check_mark:|:white_check_mark:|:large_blue_circle:|:white_check_mark:|:red_circle:|:large_blue_circle:| | | | |  
 <sub>**Merge in progress**</sub>|:white_check_mark:|:white_check_mark:|:large_blue_circle:|:white_check_mark:|:red_circle:|:large_blue_circle:| | | | |  
+
+### Additional column requirements
+**Waiting related** - all related pull requests must be approved to move from this column.

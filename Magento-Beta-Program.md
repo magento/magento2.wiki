@@ -29,7 +29,7 @@ If you are not in the partner contribution program already please complete the f
 Third, the pre-production code will be released via Composer or repo.magento.com. The date of this Beta release will be announced on our private GitHub space. Please, visit this page six weeks ahead of our set release [calendar](https://devdocs.magento.com/release/) for the latest information about our upcoming Beta release. 
 
 **Instructions to successfully download the Beta code:**
-* Please use the MageID associated with the Magento Commerce license or Partner license (same MageID used to sign the Beta Agreement). For more details on how to use Composer, please click [here](https://devdocs.magento.com/guides/v2.3/install-gde/composer.html). For troubleshooting accessing Beta code, please read [this](https://support.magento.com/hc/en-us/articles/360034120932).
+* Please use the MageID associated with the Magento Commerce license or Partner license (same MageID used to sign the Beta Agreement). For more details on how to use Composer, please click [here](https://devdocs.magento.com/guides/v2.3/install-gde/composer.html). For troubleshooting accessing Beta code, please read [this](https://support.magento.com/hc/en-us/articles/360048169471).
 
 * Lastly, we ask you to please provide your feedback and comments via the private Beta Github after installing and using the code.
 

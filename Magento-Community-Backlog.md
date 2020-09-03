@@ -14,7 +14,7 @@ Each column has specific logic to determine where issues go.
 
 Review the following to best understand how to work on Issues.
 
-### Ready for QA
+### Ready for Grooming (prev. name Ready for QA)
 All new, submitted Issues will be automatically added to this column. Maintainers working on the Issue Confirmation track work on the issues.
 
 *	_Only Community Maintainers can set/remove the label `Issue: Confirmed`_

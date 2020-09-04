@@ -9,7 +9,7 @@ Before creating an issue, please do the following:
 * Verify, that the issue you are about to report does not relate to the Magento Commerce. GitHub is intended for Magento Open Source users to report on issues related to Open Source only. There are no account management services associated with GitHub. You can report Commerce-related issues in one of two ways:
     * You can use the Support portal associated with your account
     * If you are a Partner reporting on behalf of a merchant, use the Partner portal.
-
+* Checks if the issue exists on the `2.4-develop` branch with clean Magento installation. Be advised, we only accept pull requests for `2.4-develop`. If the issue is not reproducible on `2.4-develop`, it will be closed.
 
 If you are sure that the problem you are experiencing is caused by a bug, file a new issue in a Github issue tracker following the recommendations below.
 

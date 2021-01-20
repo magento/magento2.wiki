@@ -40,6 +40,5 @@
 
 ### Useful Links
 * [Magento Community Portal](https://opensource.magento.com/)
-* [Contribution Rewards](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#points) 
-* [Component Assignments](https://github.com/magento/architecture/wiki/Component-Assignments)
+* [Contribution Rewards](https://devdocs.magento.com/guides/v2.3/contributor-guide/contributing.html#points)
 * [Magento Code of Conduct](https://github.com/magento/magento2/wiki/Magento-Code-of-Conduct)

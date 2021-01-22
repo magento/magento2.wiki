@@ -20,6 +20,9 @@
 * [Test coverage contributions](https://github.com/magento/magento2/wiki/Test-coverage-contributions)
 * [Pull Request Dashboard](https://github.com/magento/magento2/wiki/Pull-Requests-Dashboard)
 ***
+### Community Meetings
+* [Public Triage Meeting](https://github.com/magento/magento2/wiki/Public-Triage-Meeting)
+***
 ### Community Projects
 * [Slack Channels](https://opensource.magento.com/slack-channels)
 * [Magento 2 Core](https://github.com/magento/magento2)

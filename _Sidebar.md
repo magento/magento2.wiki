@@ -29,6 +29,7 @@
 * [Multi Source Inventory](https://github.com/magento/inventory)
 * [Coding Standard](https://github.com/magento/magento-coding-standard)
 * [DevDocs](https://github.com/magento/devdocs)
+* [PHP 8 Compatibility](https://github.com/magento/magento2/wiki/PHP-8-Compatibility)
 ***
 ### Best Practices
 * [Technical guidelines](https://devdocs.magento.com/guides/v2.3/coding-standards/technical-guidelines.html)

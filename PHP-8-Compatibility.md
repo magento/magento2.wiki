@@ -17,6 +17,9 @@ The mainline for the project is **php8-develop** branch that should be available
 | wikimedia/lessphp | 1.8.2               | v3.1.0               | https://github.com/magento/magento2/pull/31579 | Less processing |
 | phpstan/phpstan   | 0.12.23             | 0.12.69              | https://github.com/magento/magento2/pull/30581 | Static tests |
 | pelago/emogrifier | 3.1.0               | 5.0.0                | https://github.com/magento/magento2/pull/31772 | Email styles |
+| laminas/laminas-validator | 2.13.4      | 2.14.4               | https://github.com/magento/magento2/pull/31797 | Url validation |
+
+
 
 ## Backward incompatible changes list
 

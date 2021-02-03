@@ -19,7 +19,7 @@ The mainline for the project is **php8-develop** branch that should be available
 | pelago/emogrifier | 3.1.0               | 5.0.0                | https://github.com/magento/magento2/pull/31772 | Email styles |
 | laminas/laminas-validator | 2.13.4      | 2.14.4               | https://github.com/magento/magento2/pull/31797 | Url validation |
 | tedivm/jshrink | 1.3.3                  | 1.4.0               | https://github.com/magento/magento2/pull/31800 | Javascript minifiaction |
-| laminas/laminas-config | 2.6.0                  | 3.4.0               | https://github.com/magento/magento2/pull/31800 | Not used in Magento. Removed as 1st level dependency |
+| laminas/laminas-config | 2.6.0                  | 3.4.0               | https://github.com/magento/magento2/pull/31856 | Not used in Magento. Removed as 1st level dependency |
 
 
 

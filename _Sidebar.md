@@ -10,7 +10,6 @@
 * [Issue reporting guidelines](https://github.com/magento/magento2/wiki/Issue-reporting-guidelines)
 * [Issues Processing Workflow](https://github.com/magento/magento2/wiki/GitHub-Issues-Processing-Workflow)
 * [Magento Issue Gates](https://github.com/magento/magento2/wiki/Magento-Issue-Gates)
-* [Community Backlog](https://github.com/magento/magento2/wiki/Magento-Community-Backlog)
 ***
 ### Code Contributions
 * [Working with commits](https://github.com/magento/magento2/wiki/Working-with-commits)

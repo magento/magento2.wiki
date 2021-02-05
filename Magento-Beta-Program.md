@@ -7,7 +7,7 @@ Welcome to our Magento Beta Program and thank you for your interest in participa
 Ready to participate? Please follow the steps below.
 
 ### Sign the NDA
-First, we need your company to sign our [Beta Agreement](https://adobedealreg.secure.force.com/click2accept?type=7). To verify the authenticity of the signature, we ask you to have the Magento relationship owner, typically the owner of the _primary_ MageID associated with your company, read and sign the document linked above.
+First, we need your company to sign our [Beta Agreement](https://experiencecloudpanel.adobe.com/c/r/mbeta). To verify the authenticity of the signature, we ask you to have the Magento relationship owner, typically the owner of the _primary_ MageID associated with your company, read and sign the document linked above.
 
 Further instructions while filling out the form:
 

@@ -21,6 +21,10 @@ The mainline for the project is **php8-develop** branch that should be available
 | tedivm/jshrink | 1.3.3                  | 1.4.0               | https://github.com/magento/magento2/pull/31800 | Javascript minifiaction |
 | laminas/laminas-config | 2.6.0                  | 3.4.0               | https://github.com/magento/magento2/pull/31856 | Not used in Magento. Removed as 1st level dependency |
 | friendsofphp/php-cs-fixer | 2.16.10                 | 2.18.2               | https://github.com/magento/magento2/pull/31858 | Static tests |
+| elasticsearch/elasticsearch | 7.7.0                | 7.11.0              | https://github.com/magento/magento2/pull/32210 | Elasticsearch |
+| laminas/laminas-crypt | 2.6.0                | 3.4.0              | https://github.com/magento/magento2/pull/32200 | Enchryption |
+| laminas/laminas-math | 2.7.1                | 3.3.2             | https://github.com/magento/magento2/pull/32200 | Enchryption |
+| laminas/laminas-json | 2.6.1                | 3.2.0              | https://github.com/magento/magento2/pull/32198 | Serialization |
 
 
 ## Backward incompatible changes list

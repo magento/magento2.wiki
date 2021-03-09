@@ -25,6 +25,9 @@ The mainline for the project is **php8-develop** branch that should be available
 | laminas/laminas-crypt | 2.6.0                | 3.4.0              | https://github.com/magento/magento2/pull/32200 | Enchryption |
 | laminas/laminas-math | 2.7.1                | 3.3.2             | https://github.com/magento/magento2/pull/32200 | Enchryption |
 | laminas/laminas-json | 2.6.1                | 3.2.0              | https://github.com/magento/magento2/pull/32198 | Serialization |
+| laminas/laminas-di | 2.6.1                | 3.2.0              | https://github.com/magento/magento2/pull/31854 | DI |
+| laminas/laminas-servicemanager | 2.7.0                | 3.6.0              | https://github.com/magento/magento2/pull/31854 | DI |
+| laminas/laminas-mvc | 2.7.0                | 3.2.0              | https://github.com/magento/magento2/pull/31854 | MVC |
 
 
 ## Backward incompatible changes list

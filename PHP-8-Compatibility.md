@@ -28,6 +28,7 @@ The mainline for the project is **php8-develop** branch that should be available
 | laminas/laminas-di | 2.6.1                | 3.2.0              | https://github.com/magento/magento2/pull/31854 | DI |
 | laminas/laminas-servicemanager | 2.7.0                | 3.6.0              | https://github.com/magento/magento2/pull/31854 | DI |
 | laminas/laminas-mvc | 2.7.0                | 3.2.0              | https://github.com/magento/magento2/pull/31854 | MVC |
+| laminas/laminas-db | 2.11.3                | 2.12.0              | https://github.com/magento/magento2/pull/32330 | DB |
 
 
 ## Backward incompatible changes list

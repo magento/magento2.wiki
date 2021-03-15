@@ -32,6 +32,9 @@ The mainline for the project is **php8-develop** branch that should be available
 | laminas/laminas-code | 3.4.1                | 3.5.1              | https://github.com/magento/magento2/pull/32209 | Reflection |
 | laminas/laminas-mime | 2.5.0                | 2.8.0              | https://github.com/magento/magento2/pull/32337 | Mime |
 | laminas/laminas-view | 2.11.2                | 2.12.0              | https://github.com/magento/magento2/pull/32314 | View |
+| laminas/laminas-feed | 2.9.0                | 2.13.0              | https://github.com/magento/magento2/pull/32473 | |
+| laminas/laminas-log | 2.12.0                | 2.13.0              | https://github.com/magento/magento2/pull/32436 | |
+| laminas/laminas-console | -                | Removed              | https://github.com/magento/magento2/pull/32432 | |
 
 
 ## Backward incompatible changes list

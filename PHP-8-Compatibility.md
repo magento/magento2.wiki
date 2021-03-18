@@ -36,6 +36,7 @@ The mainline for the project is **php8-develop** branch that should be available
 | laminas/laminas-log | 2.12.0                | 2.13.0              | https://github.com/magento/magento2/pull/32436 | |
 | laminas/laminas-console | -                | Removed              | https://github.com/magento/magento2/pull/32432 | |
 | laminas/laminas-serializer | 2.7.2               | 2.10.1              | https://github.com/magento/magento2/pull/32338 | |
+| laminas/laminas-captcha | 2.7.1               | 2.10.0              | https://github.com/magento/magento2/pull/32537 | |
 
 
 ## Backward incompatible changes list

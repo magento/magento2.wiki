@@ -33,11 +33,13 @@ The mainline for the project is **php8-develop** branch that should be available
 | laminas/laminas-mime | 2.5.0                | 2.8.0              | https://github.com/magento/magento2/pull/32337 | Mime |
 | laminas/laminas-view | 2.11.2                | 2.12.0              | https://github.com/magento/magento2/pull/32314 | View |
 | laminas/laminas-feed | 2.9.0                | 2.13.0              | https://github.com/magento/magento2/pull/32473 | |
-| laminas/laminas-log | 2.12.0                | 2.13.0              | https://github.com/magento/magento2/pull/32436 | |
+| laminas/laminas-log | 2.12.0                | Removed              | https://github.com/magento/magento2/pull/32513 | |
 | laminas/laminas-console | -                | Removed              | https://github.com/magento/magento2/pull/32432 | |
-| laminas/laminas-serializer | 2.7.2               | 2.10.1              | https://github.com/magento/magento2/pull/32338 | |
+| laminas/laminas-serializer | 2.7.2               | Removed              | https://github.com/magento/magento2/pull/32513 | |
 | laminas/laminas-captcha | 2.7.1               | 2.10.0              | https://github.com/magento/magento2/pull/32537 | |
-
+| laminas/laminas-form | 2.7.1               | Removed              | https://github.com/magento/magento2/pull/32513 | |
+| laminas/laminas-filter | Added               | 2.11              | https://github.com/magento/magento2/pull/32513 | |
+| laminas/laminas-session | 2.7.3               | 2.10              | https://github.com/magento/magento2/pull/32513 | |
 
 ## Backward incompatible changes list
 

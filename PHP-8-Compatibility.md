@@ -46,10 +46,18 @@ The mainline for the project is **php8-develop** branch that should be available
 | Description                                                                                                                             | Dependency        | Pull request                                   |
 |-----------------------------------------------------------------------------------------------------------------------------------------|-------------------|------------------------------------------------|
 | Magento\Email\Model\Template\Filter constructor parameters changed                                                                      | pelago/emogrifier | https://github.com/magento/magento2/pull/31772 |
+| Magento\Widget\Model\Template\Filter constructor parameters changed (inheritance)                                                                     | pelago/emogrifier | https://github.com/magento/magento2/pull/31772 |
 | Magento\Email\Model\Template\Filter::getCssFilesContent function throws exception instead of returning exception message in the content | pelago/emogrifier | https://github.com/magento/magento2/pull/31772 |
 | Magento\Email\Model\Template\Filter::$emogrifier protected property has been removed | pelago/emogrifier | https://github.com/magento/magento2/pull/31772 |
 | \Magento\PhpStan\Formatters\FilteredErrorFormatter does not extend \PHPStan\Command\ErrorFormatter\TableErrorFormatter | phpstan/phpstan | https://github.com/magento/magento2/pull/32215 |
 | dev/tests/static/testsuite/Magento/Test/Php/_files/phpstan/phpstan.neon configuration updated | phpstan/phpstan | https://github.com/magento/magento2/pull/32215 |
+
+### Additional changes
+
+ - `phpcs:disable PHPCompatibility.Miscellaneous.RemovedAlternativePHPTags.MaybeASPOpenTagFound` added to the files that include underscore template syntax
+ - Removed usages of ReflectionParameter::getClass deprecated method
+ - Removed setup wizard assets
+ - T_NAME_QUALIFIED and T_NAME_FULLY_QUALIFIED global constants defined (if not yet) for laminas-code to properly function on PHP 7.3/7.4
 
 
 	

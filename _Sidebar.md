@@ -27,6 +27,7 @@
 * [Coding Standard](https://github.com/magento/magento-coding-standard)
 * [DevDocs](https://github.com/magento/devdocs)
 * [PHP 8 Compatibility](https://github.com/magento/magento2/wiki/PHP-8-Compatibility)
+* [Platform Health](https://github.com/magento/magento2/wiki/Platform-Health-Community-Project)
 ***
 ### Best Practices
 * [Technical guidelines](https://devdocs.magento.com/guides/v2.3/coding-standards/technical-guidelines.html)

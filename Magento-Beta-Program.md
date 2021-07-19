@@ -33,4 +33,4 @@ Third, the pre-production code will be released via Composer or repo.magento.com
 ​
 * Lastly, we ask you to provide your feedback and comments via the private Beta Github after installing and using the code.
 ​
-For more information about this program, review our [FAQ](https://partnermarketing.magento.com/ResourceFiles/a0561841-fc67-49e6-ba64-5fe41228da23.pdf), For additional questions, email us at magebeta@adobe.com.
+For more information about this program, review our [FAQ](https://fieldreadiness-adobe.highspot.com/items/5e5e6b8fc714332f32a7cd96?lfrm=rhp.0), For additional questions, email us at magebeta@adobe.com.

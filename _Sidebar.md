@@ -21,7 +21,7 @@
 * [Public Triage Meeting](https://github.com/magento/magento2/wiki/Public-Triage-Meeting)
 ***
 ### Community Projects
-* [Slack Channels](https://opensource.magento.com/slack-channels)
+* [Slack Channels](https://www.adobe.io/open/magento/slack)
 * [Magento 2 Core](https://github.com/magento/magento2)
 * [Multi Source Inventory](https://github.com/magento/inventory)
 * [Coding Standard](https://github.com/magento/magento-coding-standard)

@@ -1,1 +1,0 @@
-Page is moved to: https://www.adobe.io/open/magento/slack

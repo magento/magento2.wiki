@@ -8,7 +8,7 @@
 ***
 ### Issue Reporting
 * [Issue reporting guidelines](https://github.com/magento/magento2/wiki/Issue-reporting-guidelines)
-* [Issues Processing Workflow](https://github.com/magento/magento2/wiki/GitHub-Issues-Processing-Workflow)
+* [Issues Processing Workflow](https://devdocs.magento.com/contributor-guide/contributing.html)
 * [Magento Issue Gates](https://github.com/magento/magento2/wiki/Magento-Issue-Gates)
 ***
 ### Code Contributions

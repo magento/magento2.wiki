@@ -36,7 +36,6 @@
 * [For Solution Partners](https://github.com/magento/magento2/wiki/Magento-Solution-Partners-Contribution-Program)
 * [For Technology Partners](https://github.com/magento/magento2/wiki/Magento-Technology-Partners-Contribution-Program)
 * [Magento Beta Program](https://github.com/magento/magento2/wiki/Magento-Beta-Program)
-* [Recurring Account Confirmation](https://github.com/magento/magento2/wiki/Magento-Partners-Contribution-Program.-Recurring-Account-Confirmation)
 ***
 
 ### Useful Links
